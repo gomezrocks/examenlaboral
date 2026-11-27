@@ -82,7 +82,13 @@ export function registerExamenesLibresOrders(app, admin) {
         headers: { 'Content-Type': 'application/json', 'X-Idempotency-Key': orderRef },
         body: JSON.stringify(payload) });
       if (!order.checkout_url || order.external_reference !== orderRef) throw new Error('Respuesta de order inválida');
-      await db.collection('examenes_libres_orders').doc(orderRef).set({ mpOrderId: order.id, status: 'created' }, { merge: true });
+      const ref = db.collection('examenes_libres_orders').doc(orderRef);
+      await db.runTransaction(async tx => {
+        const saved = await tx.get(ref);
+        if (saved.data()?.status !== 'accredited') {
+          tx.set(ref, { mpOrderId: order.id, status: 'created' }, { merge: true });
+        }
+      });
       return res.json({ product: product.id, checkout_url: order.checkout_url });
     } catch (err) {
       console.error('Crear order Exámenes Libres', err);
@@ -124,7 +130,7 @@ export function registerExamenesLibresOrders(app, admin) {
         return res.status(409).json({ error: 'Order no coincide con el producto' });
       }
       if (order.status !== 'processed' || order.status_detail !== 'accredited' ||
-          Number(order.total_paid_amount) < product.amount) return res.sendStatus(200);
+          !(Number(order.total_paid_amount) >= product.amount)) return res.sendStatus(200);
       await db.runTransaction(async tx => {
         const current = await tx.get(ref);
         if (current.data()?.status === 'accredited') return;
