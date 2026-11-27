@@ -43,18 +43,18 @@ export function registerExamenesLibresOrders(app, admin) {
       if (!product) return res.status(400).json({ error: 'Producto desconocido' });
       if (!(await isProductAvailableForSale(product.id, db))) {
         return res.status(409).json({ code: 'COURSE_NOT_PUBLISHED',
-          error: 'Los pagos de 2° Básico se habilitarán al terminar la revisión de las preguntas.' });
+          error: 'Los pagos de este curso aún no están habilitados.' });
       }
       // Evitar que el estudiante pague dos veces por un curso ya desbloqueado.
       // Esta comprobación no altera la lógica histórica de 1° Básico.
-      if (product.id === 'examenesLibres2Basico') {
+      if (product.id === 'examenesLibres2Basico' || product.id === 'examenesLibres3Basico') {
         const memberSnap = await db.collection('users').doc(user.uid).get();
         const member = memberSnap.data()?.products?.[product.id];
         const until = member?.premiumUntil;
         const untilMs = until?.toMillis?.() || (until ? new Date(until).getTime() : 0);
         if (member?.premium === true && (until === null || untilMs > Date.now())) {
           return res.status(409).json({ code: 'PREMIUM_ALREADY_ACTIVE',
-            error: 'Ya tienes Premium vigente de 2° Básico. No necesitas pagar de nuevo.' });
+            error: 'Ya tienes Premium vigente de este curso. No necesitas pagar de nuevo.' });
         }
       }
       // El cliente solo selecciona un destino predefinido; nunca envía una URL arbitraria.

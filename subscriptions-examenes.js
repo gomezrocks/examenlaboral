@@ -5,7 +5,7 @@ import { validWebhookSignature } from './orders-examenes.js';
 const API = 'https://api.mercadopago.com';
 const MONTHLY_AMOUNT = 4990;
 // Acreditación siempre aislada por curso, también al reconciliar webhooks.
-const isKnownCourse = id => ['examenesLibres1Basico', 'examenesLibres2Basico'].includes(id);
+const isKnownCourse = id => ['examenesLibres1Basico', 'examenesLibres2Basico', 'examenesLibres3Basico'].includes(id);
 async function mp(path, options = {}) {
   if (!process.env.MP_EXAMENES_ACCESS_TOKEN) throw new Error('Falta token de Mercado Pago');
   const r = await fetch(API + path, { ...options, headers: {
@@ -171,7 +171,7 @@ export function registerExamenesLibresSubscriptions(app, admin) {
       if (!product || !user.uid) return res.status(400).json({ error: 'Datos inválidos' });
       if (!(await isProductAvailableForSale(product.id, db))) {
         return res.status(409).json({ code: 'COURSE_NOT_PUBLISHED',
-          error: 'Los pagos de 2° Básico se habilitarán al terminar la revisión de las preguntas.' });
+          error: 'Los pagos de este curso aún no están habilitados.' });
       }
       const payerEmail = String(req.body?.payer_email || '').trim().toLowerCase();
       if (payerEmail.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payerEmail)) {

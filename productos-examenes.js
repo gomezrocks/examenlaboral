@@ -13,6 +13,12 @@ const PRODUCTS = Object.freeze({
     reason: 'Exámenes Libres 2° Básico Premium - ApruebaTodo',
     amount: 12990, currency: 'CLP',
     backUrl: 'https://2basico.apruebatodo.cl/'
+  }),
+  examenesLibres3Basico: Object.freeze({
+    id: 'examenesLibres3Basico',
+    reason: 'Exámenes Libres 3° Básico Premium - ApruebaTodo',
+    amount: 12990, currency: 'CLP',
+    backUrl: 'https://3basico.apruebatodo.cl/'
   })
 });
 
@@ -23,6 +29,7 @@ export function getProduct(id) {
 
 // Protege NUEVOS checkouts; esta verificación ocurre en Render, no en el navegador.
 export async function isProductAvailableForSale(productId, db) {
+  if (productId === 'examenesLibres3Basico') return process.env.EXAMENES_3B_PAGOS_HABILITADOS === 'true';
   if (productId !== 'examenesLibres2Basico') return productId === 'examenesLibres1Basico';
   if (process.env.EXAMENES_2B_PAGOS_HABILITADOS !== 'true') return false;
   // La docente debe aprobar el contenido antes de publicar el producto.
