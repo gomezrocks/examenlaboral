@@ -5,7 +5,12 @@ import { validWebhookSignature } from './orders-examenes.js';
 const API = 'https://api.mercadopago.com';
 const MONTHLY_AMOUNT = 4990;
 // Acreditación siempre aislada por curso, también al reconciliar webhooks.
-const isKnownCourse = id => ['examenesLibres1Basico', 'examenesLibres2Basico', 'examenesLibres3Basico'].includes(id);
+const isKnownCourse = id => [
+  'examenesLibres1Basico',
+  'examenesLibres2Basico',
+  'examenesLibres3Basico',
+  'examenesLibres4Basico'
+].includes(id);
 async function mp(path, options = {}) {
   if (!process.env.MP_EXAMENES_ACCESS_TOKEN) throw new Error('Falta token de Mercado Pago');
   const r = await fetch(API + path, { ...options, headers: {
