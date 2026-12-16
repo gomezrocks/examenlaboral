@@ -31,6 +31,12 @@ const PRODUCTS = Object.freeze({
     reason: 'Exámenes Libres 5° Básico Premium - ApruebaTodo',
     amount: 12990, currency: 'CLP',
     backUrl: 'https://5basico.apruebatodo.cl/'
+  }),
+  examenesLibres6Basico: Object.freeze({
+    id: 'examenesLibres6Basico',
+    reason: 'Exámenes Libres 6° Básico Premium - ApruebaTodo',
+    amount: 12990, currency: 'CLP',
+    backUrl: 'https://6basico.apruebatodo.cl/'
   })
 });
 
@@ -41,6 +47,7 @@ export function getProduct(id) {
 
 // Protege NUEVOS checkouts; esta verificación ocurre en Render, no en el navegador.
 export async function isProductAvailableForSale(productId, db) {
+  if (productId === 'examenesLibres6Basico') return process.env.EXAMENES_6B_PAGOS_HABILITADOS === 'true';
   if (productId === 'examenesLibres5Basico') return process.env.EXAMENES_5B_PAGOS_HABILITADOS === 'true';
   if (productId === 'examenesLibres4Basico') return process.env.EXAMENES_4B_PAGOS_HABILITADOS === 'true';
   if (productId === 'examenesLibres3Basico') return process.env.EXAMENES_3B_PAGOS_HABILITADOS === 'true';
