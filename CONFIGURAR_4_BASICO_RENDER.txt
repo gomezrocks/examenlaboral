@@ -1,0 +1,31 @@
+CONFIGURACIÓN DE PAGOS PARA 4° BÁSICO
+=====================================
+
+Esta versión incorpora el producto:
+
+  examenesLibres4Basico
+
+Valores configurados:
+
+  Suscripción mensual: $4.990
+  Pago único:          $12.990
+  Regreso del pago:    https://4basico.apruebatodo.cl/
+
+PASOS EN RENDER
+---------------
+
+1. Publicar esta versión del backend.
+2. En Environment, agregar:
+
+   EXAMENES_4B_PAGOS_HABILITADOS=true
+
+3. Guardar los cambios y esperar el nuevo despliegue.
+4. Probar primero la suscripción y después el pago único.
+
+No es necesario agregar nuevas credenciales de Mercado Pago ni de Firebase:
+4° Básico usa las mismas variables MP_EXAMENES_* y el mismo proyecto Firebase
+de los otros cursos de Exámenes Libres.
+
+El correo escrito por el comprador sí se envía a Mercado Pago para la
+suscripción. El acceso Premium se acredita exclusivamente al UID autenticado
+de ApruebaTodo y queda aislado en products.examenesLibres4Basico.
