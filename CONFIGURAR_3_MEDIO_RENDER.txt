@@ -1,0 +1,24 @@
+CONFIGURACIÓN DE PAGOS PARA 3° MEDIO
+=====================================
+
+Esta versión incorpora examenesLibres3Medio y conserva todos los productos existentes.
+
+  Suscripción mensual: $4.990
+  Pago único:          $12.990
+  Regreso del pago:    https://3medio.apruebatodo.cl/
+
+En el repositorio conectado al servicio examenlaboral reemplaza:
+
+  productos-examenes.js
+  subscriptions-examenes.js
+  orders-examenes.js
+
+En Render > Environment agrega:
+
+  EXAMENES_3M_PAGOS_HABILITADOS=true
+
+No modifiques tokens, secretos, credenciales Firebase ni webhooks existentes.
+
+Prueba pago único, suscripción y acreditación en:
+
+  users/{uid}.products.examenesLibres3Medio

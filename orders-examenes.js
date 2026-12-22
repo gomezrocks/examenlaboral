@@ -47,7 +47,7 @@ export function registerExamenesLibresOrders(app, admin) {
       }
       // Evitar que el estudiante pague dos veces por un curso ya desbloqueado.
       // Esta comprobación no altera la lógica histórica de 1° Básico.
-      if (['examenesLibres2Basico', 'examenesLibres3Basico', 'examenesLibres4Basico', 'examenesLibres5Basico', 'examenesLibres6Basico', 'examenesLibres7Basico', 'examenesLibres8Basico', 'examenesLibres1Medio', 'examenesLibres2Medio'].includes(product.id)) {
+      if (['examenesLibres2Basico', 'examenesLibres3Basico', 'examenesLibres4Basico', 'examenesLibres5Basico', 'examenesLibres6Basico', 'examenesLibres7Basico', 'examenesLibres8Basico', 'examenesLibres1Medio', 'examenesLibres2Medio', 'examenesLibres3Medio'].includes(product.id)) {
         const memberSnap = await db.collection('users').doc(user.uid).get();
         const member = memberSnap.data()?.products?.[product.id];
         const until = member?.premiumUntil;

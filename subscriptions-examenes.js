@@ -15,7 +15,8 @@ const isKnownCourse = id => [
   'examenesLibres7Basico',
   'examenesLibres8Basico',
   'examenesLibres1Medio',
-  'examenesLibres2Medio'
+  'examenesLibres2Medio',
+  'examenesLibres3Medio'
 ].includes(id);
 async function mp(path, options = {}) {
   if (!process.env.MP_EXAMENES_ACCESS_TOKEN) throw new Error('Falta token de Mercado Pago');
