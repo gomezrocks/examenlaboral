@@ -1,0 +1,46 @@
+CONFIGURACIÓN DE PAGOS PARA 2° MEDIO
+=====================================
+
+Esta versión incorpora el producto examenesLibres2Medio sin eliminar los productos ya existentes de 1° Básico a 1° Medio.
+
+Valores configurados:
+
+  Suscripción mensual: $4.990
+  Pago único:          $12.990
+  Regreso del pago:    https://2medio.apruebatodo.cl/
+
+PASOS EN EL REPOSITORIO DEL SERVICIO RENDER
+-------------------------------------------
+
+1. Reemplazar únicamente estos tres archivos:
+
+   productos-examenes.js
+   subscriptions-examenes.js
+   orders-examenes.js
+
+2. Confirmar los cambios en el repositorio conectado al servicio examenlaboral.
+
+3. En Render > Environment, agregar:
+
+   EXAMENES_2M_PAGOS_HABILITADOS=true
+
+4. Guardar la variable y esperar que el despliegue indique “Your service is live”.
+
+5. Probar con una cuenta de Firebase que no tenga Premium:
+
+   - Suscripción mensual de $4.990.
+   - Pago único de $12.990.
+   - Regreso a https://2medio.apruebatodo.cl/.
+   - Documento users/{uid}.products.examenesLibres2Medio.
+
+NO CAMBIAR
+----------
+
+- MP_EXAMENES_ACCESS_TOKEN
+- MP_EXAMENES_WEBHOOK_SECRET
+- MP_EXAMENES_APP_ID
+- Credenciales de Firebase
+- Webhooks existentes de Mercado Pago
+
+El servidor valida el Firebase ID token, el producto, el monto, la moneda y el pago acreditado.
+El pago único deja premiumUntil en null. La suscripción extiende el acceso por un mes.

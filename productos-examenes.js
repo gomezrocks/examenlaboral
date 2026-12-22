@@ -55,6 +55,12 @@ const PRODUCTS = Object.freeze({
     reason: 'Exámenes Libres 1° Medio Premium - ApruebaTodo',
     amount: 12990, currency: 'CLP',
     backUrl: 'https://1medio.apruebatodo.cl/'
+  }),
+  examenesLibres2Medio: Object.freeze({
+    id: 'examenesLibres2Medio',
+    reason: 'Exámenes Libres 2° Medio Premium - ApruebaTodo',
+    amount: 12990, currency: 'CLP',
+    backUrl: 'https://2medio.apruebatodo.cl/'
   })
 });
 
@@ -65,6 +71,7 @@ export function getProduct(id) {
 
 // Protege NUEVOS checkouts; esta verificación ocurre en Render, no en el navegador.
 export async function isProductAvailableForSale(productId, db) {
+  if (productId === 'examenesLibres2Medio') return process.env.EXAMENES_2M_PAGOS_HABILITADOS === 'true';
   if (productId === 'examenesLibres1Medio') return process.env.EXAMENES_1M_PAGOS_HABILITADOS === 'true';
   if (productId === 'examenesLibres8Basico') return process.env.EXAMENES_8B_PAGOS_HABILITADOS === 'true';
   if (productId === 'examenesLibres7Basico') return process.env.EXAMENES_7B_PAGOS_HABILITADOS === 'true';
