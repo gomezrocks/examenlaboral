@@ -1,0 +1,24 @@
+CONFIGURACIÓN DE PAGOS PARA 4° MEDIO
+=====================================
+
+Esta versión incorpora examenesLibres4Medio y conserva todos los productos existentes.
+
+  Suscripción mensual: $4.990
+  Pago único:          $12.990
+  Regreso del pago:    https://4medio.apruebatodo.cl/
+
+En el repositorio conectado al servicio examenlaboral reemplaza:
+
+  productos-examenes.js
+  subscriptions-examenes.js
+  orders-examenes.js
+
+En Render > Environment agrega:
+
+  EXAMENES_4M_PAGOS_HABILITADOS=true
+
+No modifiques tokens, secretos, credenciales Firebase ni webhooks existentes.
+
+Prueba pago único, suscripción y acreditación en:
+
+  users/{uid}.products.examenesLibres4Medio
