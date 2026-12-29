@@ -4,6 +4,7 @@ import { dbForProduct, firebaseProjectForProduct, authForProduct } from "./fireb
 import { FieldValue, Timestamp } from "firebase-admin/firestore";
 import { registerExamenesLibresOrders } from "./orders-examenes.js";
 import { registerExamenesLibresSubscriptions } from "./subscriptions-examenes.js";
+import { registerNm2AdultPremium } from "./premium-nm2-adultos.js";
 import { registerApruebaTodoAdmin } from "./admin-apruebatodo.js";
 
 import { validWebhookSignature, registerExamenesLibresOrders as registerFinesBasicaOrders } from './orders-fines-basica.js';
@@ -41,6 +42,7 @@ const examAdmin = {
 };
 const examOrdersWebhook = registerExamenesLibresOrders(app, examAdmin);
 const examSubscriptionsWebhook = registerExamenesLibresSubscriptions(app, examAdmin);
+registerNm2AdultPremium(app, examAdmin);
 // Un único destino HTTPS de webhooks en Mercado Pago para ambas modalidades.
 app.post("/webhook-examenes-libres", async (req, res) => {
   // Diagnóstico no sensible: jamás registrar firmas o el payload completo.

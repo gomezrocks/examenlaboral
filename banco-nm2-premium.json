@@ -1,0 +1,3779 @@
+{
+  "edition": {
+    "year": 2026,
+    "title": "Segundo Nivel Medio · Adultos",
+    "reference": "Temario de validación de estudios 2026 · D.S. 257/2009",
+    "syllabus": "https://epja.mineduc.cl/wp-content/uploads/sites/43/2026/02/Temario-nivel-2-de-media-2026_1er-y-2do-semestre-vf.pdf",
+    "calendar": "https://epja.mineduc.cl/validacion-de-estudios/material-apoyo-la-examinacion/",
+    "help": "https://ayudamineduc.cl/ficha/examenes-libres-mayores-de-18-anos-12",
+    "transition": "El D.S. 136/2024 calendariza las nuevas bases del D.S. 10/2022 para Nivel Medio 2 desde 2027. Verifica el temario que MINEDUC indique para tu convocatoria."
+  },
+  "questions": [
+    {
+      "id": "NM2-LEN-B-01",
+      "subject": "LEN",
+      "code": "L01",
+      "prompt": "¿Qué llevaba Darío en la bolsa?",
+      "stimulus": "Darío llegó a la costanera con sus botas negras y una bolsa donde guardaba semillas. Iba a sembrar en la plaza, pero notó que el suelo estaba demasiado seco. Acordó con una comerciante buscar agua el día siguiente. Antes de irse dejó una nota en el portón para que sus vecinos supieran que el trabajo seguía en pie.",
+      "type": "choice",
+      "options": [
+        "Semillas",
+        "Una manguera",
+        "Herramientas",
+        "Carteles"
+      ],
+      "answer": "Semillas",
+      "explanation": "La primera oración identifica el contenido de la bolsa."
+    },
+    {
+      "id": "NM2-LEN-B-02",
+      "subject": "LEN",
+      "code": "L05",
+      "prompt": "¿Qué opción reúne un rasgo visible y una actitud de Darío?",
+      "stimulus": "Darío llegó a la costanera con sus botas negras y una bolsa donde guardaba semillas. Iba a sembrar en la plaza, pero notó que el suelo estaba demasiado seco. Acordó con una comerciante buscar agua el día siguiente. Antes de irse dejó una nota en el portón para que sus vecinos supieran que el trabajo seguía en pie.",
+      "type": "choice",
+      "options": [
+        "Lleva botas negras y busca una solución al problema",
+        "Usa zapatos blancos y olvida dar aviso",
+        "Lleva guantes verdes y rechaza toda ayuda",
+        "Viste una chaqueta azul y cancela el trabajo"
+      ],
+      "answer": "Lleva botas negras y busca una solución al problema",
+      "explanation": "El texto describe su calzado y sus acciones muestran que busca dar continuidad a la siembra."
+    },
+    {
+      "id": "NM2-LEN-B-03",
+      "subject": "LEN",
+      "code": "L03",
+      "prompt": "¿Qué se infiere de la decisión de dejar una nota?",
+      "stimulus": "Darío llegó a la costanera con sus botas negras y una bolsa donde guardaba semillas. Iba a sembrar en la plaza, pero notó que el suelo estaba demasiado seco. Acordó con una comerciante buscar agua el día siguiente. Antes de irse dejó una nota en el portón para que sus vecinos supieran que el trabajo seguía en pie.",
+      "type": "choice",
+      "options": [
+        "Quería avisar que la siembra solo se aplazaba",
+        "La comerciante no conocía el lugar",
+        "Los vecinos ya habían sembrado sin él",
+        "El portón estaba cerrado por varios meses"
+      ],
+      "answer": "Quería avisar que la siembra solo se aplazaba",
+      "explanation": "La nota comunica que el trabajo seguía en pie a pesar del cambio de fecha.",
+      "previousAnswer": "Darío quería evitar que el aplazamiento se interpretara como cancelación"
+    },
+    {
+      "id": "NM2-LEN-B-04",
+      "subject": "LEN",
+      "code": "L06",
+      "prompt": "¿Qué significa «seguía en pie» en el pasaje?",
+      "stimulus": "Darío llegó a la costanera con sus botas negras y una bolsa donde guardaba semillas. Iba a sembrar en la plaza, pero notó que el suelo estaba demasiado seco. Acordó con una comerciante buscar agua el día siguiente. Antes de irse dejó una nota en el portón para que sus vecinos supieran que el trabajo seguía en pie.",
+      "type": "choice",
+      "options": [
+        "El trabajo continuaba previsto",
+        "El portón estaba sin daños",
+        "El trabajo debía hacerse sin sentarse",
+        "La nota permanecía erguida"
+      ],
+      "answer": "El trabajo continuaba previsto",
+      "explanation": "La expresión indica continuidad de un plan."
+    },
+    {
+      "id": "NM2-LEN-B-05",
+      "subject": "LEN",
+      "code": "L04",
+      "prompt": "¿Cómo se organiza el relato?",
+      "stimulus": "Darío llegó a la costanera con sus botas negras y una bolsa donde guardaba semillas. Iba a sembrar en la plaza, pero notó que el suelo estaba demasiado seco. Acordó con una comerciante buscar agua el día siguiente. Antes de irse dejó una nota en el portón para que sus vecinos supieran que el trabajo seguía en pie.",
+      "type": "choice",
+      "options": [
+        "Un obstáculo aplaza el plan narrado",
+        "Una serie de instrucciones ordena sembrar el mismo día",
+        "Un editorial discute dos teorías sobre la sequía",
+        "Un informe compara cifras de varias plazas"
+      ],
+      "answer": "Un obstáculo aplaza el plan narrado",
+      "explanation": "El narrador cuenta el plan, el obstáculo y la decisión de moverlo.",
+      "previousAnswer": "Una acción planificada enfrenta un problema y se aplaza"
+    },
+    {
+      "id": "NM2-LEN-B-06",
+      "subject": "LEN",
+      "code": "L02",
+      "prompt": "¿Qué experiencia sugiere principalmente el poema?",
+      "stimulus": "Regresa el tren sin pasajeros.\nTiembla el andén bajo la lluvia.\nAprendí a despedirme tarde:\nel silbato ya cruzaba el río\ncuando pude levantar la mano.",
+      "type": "choice",
+      "options": [
+        "Una despedida asumida con retraso",
+        "La curiosidad por revisar un tren vacío",
+        "Una celebración junto a la estación",
+        "La búsqueda de una ruta alternativa"
+      ],
+      "answer": "Una despedida asumida con retraso",
+      "explanation": "El gesto tardío y la mención directa de la despedida orientan la lectura."
+    },
+    {
+      "id": "NM2-LEN-B-07",
+      "subject": "LEN",
+      "code": "L03",
+      "prompt": "¿Qué sugiere levantar la mano cuando el silbato ya cruzaba el río?",
+      "stimulus": "Regresa el tren sin pasajeros.\nTiembla el andén bajo la lluvia.\nAprendí a despedirme tarde:\nel silbato ya cruzaba el río\ncuando pude levantar la mano.",
+      "type": "choice",
+      "options": [
+        "El gesto llegó cuando la partida ya había avanzado",
+        "La persona que partía volvió a la estación",
+        "La voz pidió ayuda para salir del andén",
+        "El tren se detuvo sobre el puente"
+      ],
+      "answer": "El gesto llegó cuando la partida ya había avanzado",
+      "explanation": "La palabra «ya» y el contraste temporal destacan que la reacción se produjo tarde."
+    },
+    {
+      "id": "NM2-LEN-B-08",
+      "subject": "LEN",
+      "code": "L12",
+      "prompt": "¿Qué elemento del pasaje crea una imagen auditiva?",
+      "stimulus": "Regresa el tren sin pasajeros.\nTiembla el andén bajo la lluvia.\nAprendí a despedirme tarde:\nel silbato ya cruzaba el río\ncuando pude levantar la mano.",
+      "type": "choice",
+      "options": [
+        "El silbato",
+        "La mano levantada",
+        "El tren sin pasajeros",
+        "La extensión del andén"
+      ],
+      "answer": "El silbato",
+      "explanation": "Un silbato evoca un sonido."
+    },
+    {
+      "id": "NM2-LEN-B-09",
+      "subject": "LEN",
+      "code": "L07",
+      "prompt": "¿Qué palabra puede reemplazar «tiembla» en sentido literal?",
+      "stimulus": "Regresa el tren sin pasajeros.\nTiembla el andén bajo la lluvia.\nAprendí a despedirme tarde:\nel silbato ya cruzaba el río\ncuando pude levantar la mano.",
+      "type": "choice",
+      "options": [
+        "Vibra",
+        "Brilla",
+        "Se seca",
+        "Gira"
+      ],
+      "answer": "Vibra",
+      "explanation": "Vibrar conserva el sentido de oscilar o estremecerse."
+    },
+    {
+      "id": "NM2-LEN-B-10",
+      "subject": "LEN",
+      "code": "L14",
+      "prompt": "¿Qué emoción puede asociarse con la voz del poema? Fundamente con palabras del pasaje.",
+      "stimulus": "Regresa el tren sin pasajeros.\nTiembla el andén bajo la lluvia.\nAprendí a despedirme tarde:\nel silbato ya cruzaba el río\ncuando pude levantar la mano.",
+      "type": "open",
+      "model": "Se puede interpretar tristeza o añoranza: la voz declara haber aprendido tarde a despedirse y solo reacciona cuando el tren ya se aleja.",
+      "rubric": [
+        "Propone una emoción compatible con el texto.",
+        "Usa una frase o un verso para justificarla."
+      ]
+    },
+    {
+      "id": "NM2-LEN-B-11",
+      "subject": "LEN",
+      "code": "L01",
+      "prompt": "¿Cuántos pedidos faltan?",
+      "stimulus": "[En una cocina comunal. Ramona mira la lista pegada a la pared.]\nRAMONA: Faltan tres pedidos, pero el furgón sale en cinco minutos.\nLUIS: Si esperamos, todos recibirán tarde. Voy a organizar otro viaje para los tres.\nRAMONA: [Dobla la lista.] Déjame los nombres para avisarles ahora.",
+      "type": "choice",
+      "options": [
+        "Tres",
+        "Cinco",
+        "Ocho",
+        "Diez"
+      ],
+      "answer": "Tres",
+      "explanation": "Ramona indica la cantidad pendiente en su primera intervención."
+    },
+    {
+      "id": "NM2-LEN-B-13",
+      "subject": "LEN",
+      "code": "L05",
+      "prompt": "¿Qué actitud caracteriza a Ramona al final?",
+      "stimulus": "[En una cocina comunal. Ramona mira la lista pegada a la pared.]\nRAMONA: Faltan tres pedidos, pero el furgón sale en cinco minutos.\nLUIS: Si esperamos, todos recibirán tarde. Voy a organizar otro viaje para los tres.\nRAMONA: [Dobla la lista.] Déjame los nombres para avisarles ahora.",
+      "type": "choice",
+      "options": [
+        "Busca informar de inmediato a los afectados",
+        "Oculta el retraso a los afectados",
+        "Se niega a participar en la solución",
+        "Quiere retrasar deliberadamente todos los pedidos"
+      ],
+      "answer": "Busca informar de inmediato a los afectados",
+      "explanation": "Pide los nombres para avisarles ahora."
+    },
+    {
+      "id": "NM2-LEN-B-14",
+      "subject": "LEN",
+      "code": "L12",
+      "prompt": "¿Qué función cumple «Dobla la lista»?",
+      "stimulus": "[En una cocina comunal. Ramona mira la lista pegada a la pared.]\nRAMONA: Faltan tres pedidos, pero el furgón sale en cinco minutos.\nLUIS: Si esperamos, todos recibirán tarde. Voy a organizar otro viaje para los tres.\nRAMONA: [Dobla la lista.] Déjame los nombres para avisarles ahora.",
+      "type": "choice",
+      "options": [
+        "Marca un gesto en la escena",
+        "Explica el recorrido del furgón",
+        "Resume lo que contestarán los vecinos",
+        "Entrega un cálculo del número de pedidos"
+      ],
+      "answer": "Marca un gesto en la escena",
+      "explanation": "La indicación hace visible un gesto de Ramona durante el diálogo.",
+      "previousAnswer": "Indica una acción física para la representación"
+    },
+    {
+      "id": "NM2-LEN-B-15",
+      "subject": "LEN",
+      "code": "L03",
+      "prompt": "¿Qué intención se deduce de la decisión de Luis?",
+      "stimulus": "[En una cocina comunal. Ramona mira la lista pegada a la pared.]\nRAMONA: Faltan tres pedidos, pero el furgón sale en cinco minutos.\nLUIS: Si esperamos, todos recibirán tarde. Voy a organizar otro viaje para los tres.\nRAMONA: [Dobla la lista.] Déjame los nombres para avisarles ahora.",
+      "type": "choice",
+      "options": [
+        "Evitar que un retraso afecte a todos los pedidos",
+        "Cancelar definitivamente los tres pedidos",
+        "Cobrar un recargo por cada entrega",
+        "Hacer que el furgón espere a toda costa"
+      ],
+      "answer": "Evitar que un retraso afecte a todos los pedidos",
+      "explanation": "Organiza un segundo viaje para separar las entregas pendientes de las que salen a tiempo."
+    },
+    {
+      "id": "NM2-LEN-B-16",
+      "subject": "LEN",
+      "code": "L11",
+      "prompt": "¿Qué afirmación expresa una valoración?",
+      "stimulus": "Aviso vecinal. Para usar la sala de estudio: primero reserve una hora en la entrada, luego reciba el número de mesa. El uso está sujeto a cupo. La sala abrió de lunes a viernes durante el piloto y recibió 72 visitas. «Es la mejor forma de aprovechar el espacio», señaló una usuaria.\n[Un reloj aparece junto a la instrucción de reserva.]",
+      "type": "choice",
+      "options": [
+        "Es la mejor forma de aprovechar el espacio",
+        "Se registraron 72 visitas",
+        "La sala abrió de lunes a viernes",
+        "El número de mesa se entrega después de reservar"
+      ],
+      "answer": "Es la mejor forma de aprovechar el espacio",
+      "explanation": "«La mejor forma» es un juicio de la usuaria."
+    },
+    {
+      "id": "NM2-LEN-B-17",
+      "subject": "LEN",
+      "code": "L02",
+      "prompt": "¿Qué acción busca orientar el aviso?",
+      "stimulus": "Aviso vecinal. Para usar la sala de estudio: primero reserve una hora en la entrada, luego reciba el número de mesa. El uso está sujeto a cupo. La sala abrió de lunes a viernes durante el piloto y recibió 72 visitas. «Es la mejor forma de aprovechar el espacio», señaló una usuaria.\n[Un reloj aparece junto a la instrucción de reserva.]",
+      "type": "choice",
+      "options": [
+        "Reservar y obtener una mesa en la sala",
+        "Cancelar la apertura del recinto",
+        "Diseñar un reloj para el piloto",
+        "Obtener una licencia de estudios"
+      ],
+      "answer": "Reservar y obtener una mesa en la sala",
+      "explanation": "Las dos instrucciones indican qué hacer para acceder a la sala."
+    },
+    {
+      "id": "NM2-LEN-B-18",
+      "subject": "LEN",
+      "code": "L12",
+      "prompt": "¿Cómo aporta el reloj al aviso?",
+      "stimulus": "Aviso vecinal. Para usar la sala de estudio: primero reserve una hora en la entrada, luego reciba el número de mesa. El uso está sujeto a cupo. La sala abrió de lunes a viernes durante el piloto y recibió 72 visitas. «Es la mejor forma de aprovechar el espacio», señaló una usuaria.\n[Un reloj aparece junto a la instrucción de reserva.]",
+      "type": "choice",
+      "options": [
+        "Refuerza visualmente la idea de reservar una hora",
+        "Prueba que todos reservaron a la misma hora",
+        "Indica qué día cerró el recinto",
+        "Reemplaza el dato de número de mesa"
+      ],
+      "answer": "Refuerza visualmente la idea de reservar una hora",
+      "explanation": "El símbolo complementa el texto de la reserva."
+    },
+    {
+      "id": "NM2-LEN-B-20",
+      "subject": "LEN",
+      "code": "L13",
+      "prompt": "¿Con qué problema actual se puede relacionar el aviso?",
+      "stimulus": "Aviso vecinal. Para usar la sala de estudio: primero reserve una hora en la entrada, luego reciba el número de mesa. El uso está sujeto a cupo. La sala abrió de lunes a viernes durante el piloto y recibió 72 visitas. «Es la mejor forma de aprovechar el espacio», señaló una usuaria.\n[Un reloj aparece junto a la instrucción de reserva.]",
+      "type": "choice",
+      "options": [
+        "La necesidad de contar con espacios de estudio fuera del hogar",
+        "La eliminación de horarios en todos los servicios",
+        "La pérdida de interés por estudiar en comunidad",
+        "El aumento del precio internacional de la construcción"
+      ],
+      "answer": "La necesidad de contar con espacios de estudio fuera del hogar",
+      "explanation": "La sala facilita el acceso a un espacio de estudio a quienes lo necesitan."
+    },
+    {
+      "id": "NM2-LEN-B-21",
+      "subject": "LEN",
+      "code": "L09",
+      "prompt": "¿Qué postura defiende la carta?",
+      "stimulus": "Carta al director. Sería útil incorporar sombra en la feria del barrio. Quienes esperan el bus junto a los puestos permanecen varios minutos al sol. Algunas personas temen que plantar árboles reduzca el espacio de paso; por eso sugiero comparar la instalación de toldos retráctiles con la plantación en puntos amplios. Conviene medir la temperatura y observar el tránsito antes de adoptar una solución.",
+      "type": "choice",
+      "options": [
+        "Es útil incorporar sombra en la feria",
+        "Los árboles siempre impiden el tránsito",
+        "La feria debe cerrar durante el verano",
+        "La temperatura ya fue medida en todo el barrio"
+      ],
+      "answer": "Es útil incorporar sombra en la feria",
+      "explanation": "La primera oración formula la postura, luego se discute cómo aplicarla."
+    },
+    {
+      "id": "NM2-LEN-B-22",
+      "subject": "LEN",
+      "code": "L08",
+      "prompt": "¿Cómo progresa el argumento?",
+      "stimulus": "Carta al director. Sería útil incorporar sombra en la feria del barrio. Quienes esperan el bus junto a los puestos permanecen varios minutos al sol. Algunas personas temen que plantar árboles reduzca el espacio de paso; por eso sugiero comparar la instalación de toldos retráctiles con la plantación en puntos amplios. Conviene medir la temperatura y observar el tránsito antes de adoptar una solución.",
+      "type": "choice",
+      "options": [
+        "Postura, razón, objeción y alternativas por evaluar",
+        "Cronología, relato personal y despedida",
+        "Preguntas, definiciones y una receta final",
+        "Resultados, metodología y una conclusión estadística"
+      ],
+      "answer": "Postura, razón, objeción y alternativas por evaluar",
+      "explanation": "La autora identifica una necesidad, admite un reparo y ofrece formas de evaluarlo."
+    },
+    {
+      "id": "NM2-LEN-B-23",
+      "subject": "LEN",
+      "code": "L10",
+      "prompt": "¿Para qué se menciona el temor de que se reduzca el espacio de paso?",
+      "stimulus": "Carta al director. Sería útil incorporar sombra en la feria del barrio. Quienes esperan el bus junto a los puestos permanecen varios minutos al sol. Algunas personas temen que plantar árboles reduzca el espacio de paso; por eso sugiero comparar la instalación de toldos retráctiles con la plantación en puntos amplios. Conviene medir la temperatura y observar el tránsito antes de adoptar una solución.",
+      "type": "choice",
+      "options": [
+        "Para reconocer un reparo que las alternativas deben abordar",
+        "Para informar que los toldos ya se instalaron",
+        "Para afirmar que la feria quedó sin transporte",
+        "Para explicar con cifras el efecto de los árboles"
+      ],
+      "answer": "Para reconocer un reparo que las alternativas deben abordar",
+      "explanation": "La mención cumple una función de contraargumento dentro de la carta."
+    },
+    {
+      "id": "NM2-LEN-B-24",
+      "subject": "LEN",
+      "code": "L06",
+      "prompt": "¿Qué implica que los toldos sean «retráctiles»?",
+      "stimulus": "Carta al director. Sería útil incorporar sombra en la feria del barrio. Quienes esperan el bus junto a los puestos permanecen varios minutos al sol. Algunas personas temen que plantar árboles reduzca el espacio de paso; por eso sugiero comparar la instalación de toldos retráctiles con la plantación en puntos amplios. Conviene medir la temperatura y observar el tránsito antes de adoptar una solución.",
+      "type": "choice",
+      "options": [
+        "Pueden recogerse cuando sea necesario",
+        "Se construyen necesariamente con árboles",
+        "Solo funcionan cuando no hay sol",
+        "Deben cubrir toda la calle de manera permanente"
+      ],
+      "answer": "Pueden recogerse cuando sea necesario",
+      "explanation": "Retráctil significa que puede extenderse y recogerse."
+    },
+    {
+      "id": "NM2-LEN-B-25",
+      "subject": "LEN",
+      "code": "L14",
+      "prompt": "¿Qué dos datos usaría para evaluar una de las soluciones? Fundamente con la carta.",
+      "stimulus": "Carta al director. Sería útil incorporar sombra en la feria del barrio. Quienes esperan el bus junto a los puestos permanecen varios minutos al sol. Algunas personas temen que plantar árboles reduzca el espacio de paso; por eso sugiero comparar la instalación de toldos retráctiles con la plantación en puntos amplios. Conviene medir la temperatura y observar el tránsito antes de adoptar una solución.",
+      "type": "open",
+      "model": "Mediría la temperatura en la espera y observaría si quedan accesos amplios. La carta busca reducir la exposición al sol y conservar el espacio de paso.",
+      "rubric": [
+        "Propone dos mediciones o observaciones distintas.",
+        "Explica cómo se relacionan con la necesidad y con el reparo de la carta."
+      ]
+    },
+    {
+      "id": "NM2-MAT-A-02",
+      "subject": "MAT",
+      "code": "M02",
+      "prompt": "¿Cuál es la forma simplificada de √72?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "6√2",
+        "2√6",
+        "6√6",
+        "12√2"
+      ],
+      "answer": "6√2",
+      "explanation": "Como 72 = 36 × 2, se puede extraer el factor 6 de la raíz."
+    },
+    {
+      "id": "NM2-MAT-A-03",
+      "subject": "MAT",
+      "code": "M02",
+      "prompt": "¿Cuánto vale √36 × √9?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "18",
+        "9",
+        "19",
+        "36"
+      ],
+      "answer": "18",
+      "explanation": "Cada raíz corresponde a un entero. Al multiplicar 6 por 3 se obtiene 18."
+    },
+    {
+      "id": "NM2-MAT-A-04",
+      "subject": "MAT",
+      "code": "M03",
+      "prompt": "Un patio cuadrado tiene 36 m². ¿Cuántos metros de borde necesita para cubrir sus cuatro lados?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "24",
+        "6",
+        "12",
+        "18"
+      ],
+      "answer": "24",
+      "explanation": "La raíz del área da 6 m por lado y el perímetro es cuatro veces esa longitud."
+    },
+    {
+      "id": "NM2-MAT-A-05",
+      "subject": "MAT",
+      "code": "M03",
+      "prompt": "Un listón conecta esquinas opuestas de un marco rectangular de 9 por 12 cm. ¿Cuántos centímetros mide el listón?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "15",
+        "9",
+        "12",
+        "21"
+      ],
+      "answer": "15",
+      "explanation": "Por Pitágoras, se calcula √((9)² + (12)²), que da 15 cm."
+    },
+    {
+      "id": "NM2-MAT-A-06",
+      "subject": "MAT",
+      "code": "M04",
+      "prompt": "¿Qué punto pasa por la gráfica de y = 3ˣ?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "(0, 1)",
+        "(0, 0)",
+        "(1, 0)",
+        "(0, 3)"
+      ],
+      "answer": "(0, 1)",
+      "explanation": "Para cualquier base positiva, elevar a cero da 1.",
+      "visual": {
+        "kind": "function",
+        "curve": "exp",
+        "base": 3,
+        "title": "Función exponencial de base 3"
+      }
+    },
+    {
+      "id": "NM2-MAT-A-08",
+      "subject": "MAT",
+      "code": "M05",
+      "prompt": "Un adhesivo conserva la mitad de su humedad inicial cada hora. Partió con 96 gramos. Según el modelo, ¿cuántos quedan al cabo de 3 horas?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "12",
+        "24",
+        "48",
+        "84"
+      ],
+      "answer": "12",
+      "explanation": "Después de tres reducciones a la mitad queda 1/8 de la cantidad de inicio."
+    },
+    {
+      "id": "NM2-MAT-A-09",
+      "subject": "MAT",
+      "code": "M05",
+      "prompt": "Una campaña parte con 6 avisos compartidos y el total se triplica cada día. ¿Cuál es el total tras 3 días según ese modelo?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "162",
+        "54",
+        "18",
+        "24"
+      ],
+      "answer": "162",
+      "explanation": "Se multiplica el total inicial por 3³ = 27, dando 162."
+    },
+    {
+      "id": "NM2-MAT-A-10",
+      "subject": "MAT",
+      "code": "M06",
+      "prompt": "Un medidor utiliza M = log₁₀(R). Si R = 1000, ¿cuál es M?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "3",
+        "4",
+        "10",
+        "1000"
+      ],
+      "answer": "3",
+      "explanation": "El logaritmo es el exponente al que debe elevarse 10 para obtener 1000."
+    },
+    {
+      "id": "NM2-MAT-A-11",
+      "subject": "MAT",
+      "code": "M06",
+      "prompt": "En el modelo t = log₂(Q), ¿cuánto vale t cuando Q = 64?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "6",
+        "3",
+        "7",
+        "12"
+      ],
+      "answer": "6",
+      "explanation": "Como 2 elevado a 6 produce 64, t vale 6."
+    },
+    {
+      "id": "NM2-MAT-A-12",
+      "subject": "MAT",
+      "code": "M07",
+      "prompt": "La altura de una pelota se modela como h(t) = −t² + 6t, con t en segundos. ¿Cuál es su altura máxima en metros?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "9",
+        "3",
+        "6",
+        "8"
+      ],
+      "answer": "9",
+      "explanation": "El vértice está en t = 3. Al reemplazar se obtiene 9 m."
+    },
+    {
+      "id": "NM2-MAT-A-13",
+      "subject": "MAT",
+      "code": "M07",
+      "prompt": "Un huerto rectangular usa 24 metros de cerco. Si un lado mide x, su área es A(x)=x(12−x). ¿Qué valor de x en metros maximiza el área?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "6",
+        "5",
+        "7",
+        "12"
+      ],
+      "answer": "6",
+      "explanation": "La parábola abre hacia abajo y su eje de simetría queda a la mitad entre sus ceros."
+    },
+    {
+      "id": "NM2-MAT-A-14",
+      "subject": "MAT",
+      "code": "M08",
+      "prompt": "¿Cuáles son las soluciones de x² − 36 = 0?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "−6 y 6",
+        "6 solamente",
+        "0 y 6",
+        "−36 y 36"
+      ],
+      "answer": "−6 y 6",
+      "explanation": "Hay dos soluciones porque tanto 6 como −6 tienen cuadrado 36."
+    },
+    {
+      "id": "NM2-MAT-A-15",
+      "subject": "MAT",
+      "code": "M08",
+      "prompt": "¿Cuál es la única solución de (x − 3)² = 0?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "3",
+        "-3",
+        "0",
+        "6"
+      ],
+      "answer": "3",
+      "explanation": "Un cuadrado es cero únicamente si su base vale cero."
+    },
+    {
+      "id": "NM2-MAT-A-16",
+      "subject": "MAT",
+      "code": "M09",
+      "prompt": "Una cubierta rectangular mide x metros de ancho y 3 metros más de largo. Si su área es 54 m², ¿qué ecuación permite calcular x?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "x² + 3x = 54",
+        "2x + 3 = 54",
+        "x² + 3 = 54",
+        "x² − 3x = 54"
+      ],
+      "answer": "x² + 3x = 54",
+      "explanation": "El área es ancho por largo. Multiplicar x(x + k) produce una ecuación cuadrática."
+    },
+    {
+      "id": "NM2-MAT-A-17",
+      "subject": "MAT",
+      "code": "M10",
+      "prompt": "En un triángulo rectángulo, el cateto opuesto al ángulo θ mide 9 y la hipotenusa 15. ¿Cuál es sen(θ)?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "0,6",
+        "0,75",
+        "0,8",
+        "1,25"
+      ],
+      "answer": "0,6",
+      "explanation": "El seno corresponde al cociente entre el cateto opuesto y la hipotenusa."
+    },
+    {
+      "id": "NM2-MAT-A-18",
+      "subject": "MAT",
+      "code": "M10",
+      "prompt": "En un triángulo rectángulo, los catetos opuesto y adyacente a θ miden 18 y 24. ¿Cuánto vale tan(θ)?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "0,75",
+        "0,6",
+        "0,8",
+        "1,333"
+      ],
+      "answer": "0,75",
+      "explanation": "La tangente es el cateto opuesto dividido por el adyacente."
+    },
+    {
+      "id": "NM2-MAT-A-19",
+      "subject": "MAT",
+      "code": "M11",
+      "prompt": "Desde un punto a 12 m de un mástil se observa su punta con un ángulo de elevación de 45°. Si se mide desde el suelo, ¿cuántos metros mide el mástil?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "12",
+        "6",
+        "18",
+        "24"
+      ],
+      "answer": "12",
+      "explanation": "La tangente de 45° vale 1. En este triángulo, altura y distancia horizontal son iguales."
+    },
+    {
+      "id": "NM2-MAT-A-20",
+      "subject": "MAT",
+      "code": "M12",
+      "prompt": "¿Cuál es la frecuencia total de los dos primeros intervalos?",
+      "stimulus": "Duración de viajes (minutos) | Frecuencia\n[0, 10) | 6\n[10, 20) | 7\n[20, 30) | 5",
+      "type": "choice",
+      "options": [
+        "13",
+        "6",
+        "7",
+        "11"
+      ],
+      "answer": "13",
+      "explanation": "La frecuencia total se obtiene sumando las cantidades de los dos intervalos.",
+      "visual": {
+        "kind": "histogram",
+        "title": "Duración de los viajes",
+        "intervals": [
+          "[0, 10)",
+          "[10, 20)",
+          "[20, 30)"
+        ],
+        "values": [
+          6,
+          7,
+          5
+        ],
+        "replaceStimulus": true
+      }
+    },
+    {
+      "id": "NM2-MAT-A-21",
+      "subject": "MAT",
+      "code": "M12",
+      "prompt": "Si las tres clases tienen igual ancho, ¿cuál es el intervalo con la barra más alta?",
+      "stimulus": "Altura de barras\n[0, 10): 2\n[10, 20): 4\n[20, 30): 8",
+      "type": "choice",
+      "options": [
+        "[20, 30)",
+        "[0, 10)",
+        "[10, 20)",
+        "Las tres alturas son iguales"
+      ],
+      "answer": "[20, 30)",
+      "explanation": "Para intervalos de igual amplitud, la clase de mayor frecuencia tiene la barra más alta.",
+      "visual": {
+        "kind": "histogram",
+        "title": "Frecuencias por intervalo",
+        "intervals": [
+          "[0, 10)",
+          "[10, 20)",
+          "[20, 30)"
+        ],
+        "values": [
+          2,
+          4,
+          8
+        ],
+        "replaceStimulus": true
+      }
+    },
+    {
+      "id": "NM2-MAT-A-23",
+      "subject": "MAT",
+      "code": "M14",
+      "prompt": "De 24 solicitudes, 12 llegaron por internet y 6 de ellas se resolvieron el mismo día. Entre las que llegaron por internet, ¿cuál fue la probabilidad de resolverse ese día?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "0,5",
+        "0,25",
+        "0,4",
+        "0,75"
+      ],
+      "answer": "0,5",
+      "explanation": "La condición restringe el denominador a las 12 solicitudes por internet. Se divide 6 por 12."
+    },
+    {
+      "id": "NM2-MAT-A-24",
+      "subject": "MAT",
+      "code": "M14",
+      "prompt": "Una persona utiliza dos rutas posibles. P(A) = 0,5, P(B) = 0,4 y P(A y B) = 0,2. ¿Cuál es P(A o B)?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "0,7",
+        "0,2",
+        "0,5",
+        "0,9"
+      ],
+      "answer": "0,7",
+      "explanation": "Se suman 0,5 y 0,4 y se resta 0,2 para evitar contar dos veces la intersección."
+    },
+    {
+      "id": "NM2-MAT-A-25",
+      "subject": "MAT",
+      "code": "M09",
+      "prompt": "Un terreno rectangular tiene área de 54 m². Su largo supera en 3 m al ancho. Plantee una ecuación, encuentre el ancho y descarte la solución que no tiene sentido físico.",
+      "stimulus": "",
+      "type": "open",
+      "model": "Si x es el ancho, entonces x(x + 3) = 54. Se factoriza como (x − 6)(x + 9) = 0. El ancho es 6 m, pues la raíz negativa se descarta.",
+      "rubric": [
+        "Define la incógnita y plantea un producto de dimensiones.",
+        "Obtiene ambas raíces y descarta la longitud negativa."
+      ]
+    },
+    {
+      "id": "NM2-MAT-B-01",
+      "subject": "MAT",
+      "code": "M01",
+      "prompt": "¿Qué expresión es equivalente a la raíz cuadrada de 49?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "49 elevado a 1/2",
+        "49 elevado a 2",
+        "49 dividido por 2",
+        "49 elevado a −1/2"
+      ],
+      "answer": "49 elevado a 1/2",
+      "explanation": "La raíz cuadrada principal corresponde a la potencia con exponente 1/2."
+    },
+    {
+      "id": "NM2-MAT-B-02",
+      "subject": "MAT",
+      "code": "M02",
+      "prompt": "¿Cuál es la forma simplificada de √98?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "7√2",
+        "2√7",
+        "7√7",
+        "14√2"
+      ],
+      "answer": "7√2",
+      "explanation": "Como 98 = 49 × 2, se puede extraer el factor 7 de la raíz."
+    },
+    {
+      "id": "NM2-MAT-B-03",
+      "subject": "MAT",
+      "code": "M02",
+      "prompt": "¿Cuánto vale √49 × √16?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "28",
+        "11",
+        "29",
+        "56"
+      ],
+      "answer": "28",
+      "explanation": "Cada raíz corresponde a un entero. Al multiplicar 7 por 4 se obtiene 28."
+    },
+    {
+      "id": "NM2-MAT-B-04",
+      "subject": "MAT",
+      "code": "M03",
+      "prompt": "Un patio cuadrado tiene 49 m². ¿Cuántos metros de borde necesita para cubrir sus cuatro lados?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "28",
+        "7",
+        "14",
+        "21"
+      ],
+      "answer": "28",
+      "explanation": "La raíz del área da 7 m por lado y el perímetro es cuatro veces esa longitud."
+    },
+    {
+      "id": "NM2-MAT-B-05",
+      "subject": "MAT",
+      "code": "M03",
+      "prompt": "Un listón conecta esquinas opuestas de un marco rectangular de 12 por 16 cm. ¿Cuántos centímetros mide el listón?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "20",
+        "12",
+        "16",
+        "28"
+      ],
+      "answer": "20",
+      "explanation": "Por Pitágoras, se calcula √((12)² + (16)²), que da 20 cm."
+    },
+    {
+      "id": "NM2-MAT-B-06",
+      "subject": "MAT",
+      "code": "M04",
+      "prompt": "¿Qué punto pasa por la gráfica de y = 4ˣ?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "(0, 1)",
+        "(0, 0)",
+        "(1, 0)",
+        "(0, 4)"
+      ],
+      "answer": "(0, 1)",
+      "explanation": "Para cualquier base positiva, elevar a cero da 1.",
+      "visual": {
+        "kind": "function",
+        "curve": "exp",
+        "base": 4,
+        "title": "Función exponencial de base 4"
+      }
+    },
+    {
+      "id": "NM2-MAT-B-07",
+      "subject": "MAT",
+      "code": "M04",
+      "prompt": "Para y = log en base 4 de x, ¿qué punto de la gráfica corresponde a y = 1?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "(4, 1)",
+        "(1, 1)",
+        "(1, 4)",
+        "(0, 1)"
+      ],
+      "answer": "(4, 1)",
+      "explanation": "El logaritmo es 1 cuando x es la propia base. La entrada x debe ser positiva.",
+      "visual": {
+        "kind": "function",
+        "curve": "log",
+        "base": 4,
+        "title": "Función logarítmica de base 4"
+      }
+    },
+    {
+      "id": "NM2-MAT-B-08",
+      "subject": "MAT",
+      "code": "M05",
+      "prompt": "Un adhesivo conserva la mitad de su humedad inicial cada hora. Partió con 112 gramos. Según el modelo, ¿cuántos quedan al cabo de 3 horas?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "14",
+        "28",
+        "56",
+        "98"
+      ],
+      "answer": "14",
+      "explanation": "Después de tres reducciones a la mitad queda 1/8 de la cantidad de inicio."
+    },
+    {
+      "id": "NM2-MAT-B-09",
+      "subject": "MAT",
+      "code": "M05",
+      "prompt": "Una campaña parte con 7 avisos compartidos y el total se triplica cada día. ¿Cuál es el total tras 3 días según ese modelo?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "189",
+        "63",
+        "21",
+        "28"
+      ],
+      "answer": "189",
+      "explanation": "Se multiplica el total inicial por 3³ = 27, dando 189."
+    },
+    {
+      "id": "NM2-MAT-B-10",
+      "subject": "MAT",
+      "code": "M06",
+      "prompt": "Un medidor utiliza M = log₁₀(R). Si R = 10000, ¿cuál es M?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "4",
+        "5",
+        "10",
+        "10000"
+      ],
+      "answer": "4",
+      "explanation": "El logaritmo es el exponente al que debe elevarse 10 para obtener 10000."
+    },
+    {
+      "id": "NM2-MAT-B-12",
+      "subject": "MAT",
+      "code": "M07",
+      "prompt": "La altura de una pelota se modela como h(t) = −t² + 8t, con t en segundos. ¿Cuál es su altura máxima en metros?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "16",
+        "4",
+        "8",
+        "15"
+      ],
+      "answer": "16",
+      "explanation": "El vértice está en t = 4. Al reemplazar se obtiene 16 m."
+    },
+    {
+      "id": "NM2-MAT-B-13",
+      "subject": "MAT",
+      "code": "M07",
+      "prompt": "Un huerto rectangular usa 28 metros de cerco. Si un lado mide x, su área es A(x)=x(14−x). ¿Qué valor de x en metros maximiza el área?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "14"
+      ],
+      "answer": "7",
+      "explanation": "La parábola abre hacia abajo y su eje de simetría queda a la mitad entre sus ceros."
+    },
+    {
+      "id": "NM2-MAT-B-14",
+      "subject": "MAT",
+      "code": "M08",
+      "prompt": "¿Cuáles son las soluciones de x² − 49 = 0?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "−7 y 7",
+        "7 solamente",
+        "0 y 7",
+        "−49 y 49"
+      ],
+      "answer": "−7 y 7",
+      "explanation": "Hay dos soluciones porque tanto 7 como −7 tienen cuadrado 49."
+    },
+    {
+      "id": "NM2-MAT-B-15",
+      "subject": "MAT",
+      "code": "M08",
+      "prompt": "¿Cuál es la única solución de (x − 4)² = 0?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "4",
+        "-4",
+        "0",
+        "8"
+      ],
+      "answer": "4",
+      "explanation": "Un cuadrado es cero únicamente si su base vale cero."
+    },
+    {
+      "id": "NM2-MAT-B-16",
+      "subject": "MAT",
+      "code": "M09",
+      "prompt": "Una cubierta rectangular mide x metros de ancho y 4 metros más de largo. Si su área es 77 m², ¿qué ecuación permite calcular x?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "x² + 4x = 77",
+        "2x + 4 = 77",
+        "x² + 4 = 77",
+        "x² − 4x = 77"
+      ],
+      "answer": "x² + 4x = 77",
+      "explanation": "El área es ancho por largo. Multiplicar x(x + k) produce una ecuación cuadrática."
+    },
+    {
+      "id": "NM2-MAT-B-17",
+      "subject": "MAT",
+      "code": "M10",
+      "prompt": "En un triángulo rectángulo, el cateto opuesto al ángulo θ mide 12 y la hipotenusa 20. ¿Cuál es sen(θ)?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "0,6",
+        "0,75",
+        "0,8",
+        "1,25"
+      ],
+      "answer": "0,6",
+      "explanation": "El seno corresponde al cociente entre el cateto opuesto y la hipotenusa."
+    },
+    {
+      "id": "NM2-MAT-B-19",
+      "subject": "MAT",
+      "code": "M11",
+      "prompt": "Desde un punto a 14 m de un mástil se observa su punta con un ángulo de elevación de 45°. Si se mide desde el suelo, ¿cuántos metros mide el mástil?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "14",
+        "7",
+        "21",
+        "28"
+      ],
+      "answer": "14",
+      "explanation": "La tangente de 45° vale 1. En este triángulo, altura y distancia horizontal son iguales."
+    },
+    {
+      "id": "NM2-MAT-B-20",
+      "subject": "MAT",
+      "code": "M12",
+      "prompt": "¿Cuál es la frecuencia total de los dos primeros intervalos?",
+      "stimulus": "Duración de viajes (minutos) | Frecuencia\n[0, 10) | 7\n[10, 20) | 8\n[20, 30) | 6",
+      "type": "choice",
+      "options": [
+        "15",
+        "7",
+        "8",
+        "13"
+      ],
+      "answer": "15",
+      "explanation": "La frecuencia total se obtiene sumando las cantidades de los dos intervalos.",
+      "visual": {
+        "kind": "histogram",
+        "title": "Duración de los viajes",
+        "intervals": [
+          "[0, 10)",
+          "[10, 20)",
+          "[20, 30)"
+        ],
+        "values": [
+          7,
+          8,
+          6
+        ],
+        "replaceStimulus": true
+      }
+    },
+    {
+      "id": "NM2-MAT-B-21",
+      "subject": "MAT",
+      "code": "M12",
+      "prompt": "Si las tres clases tienen igual ancho, ¿cuál es el intervalo con la barra más alta?",
+      "stimulus": "Altura de barras\n[0, 10): 4\n[10, 20): 9\n[20, 30): 6",
+      "type": "choice",
+      "options": [
+        "[10, 20)",
+        "[0, 10)",
+        "[20, 30)",
+        "Las tres alturas son iguales"
+      ],
+      "answer": "[10, 20)",
+      "explanation": "Para intervalos de igual amplitud, la clase de mayor frecuencia tiene la barra más alta.",
+      "visual": {
+        "kind": "histogram",
+        "title": "Frecuencias por intervalo",
+        "intervals": [
+          "[0, 10)",
+          "[10, 20)",
+          "[20, 30)"
+        ],
+        "values": [
+          4,
+          9,
+          6
+        ],
+        "replaceStimulus": true
+      }
+    },
+    {
+      "id": "NM2-MAT-B-22",
+      "subject": "MAT",
+      "code": "M13",
+      "prompt": "Para estimar la satisfacción con una feria durante todo el día, ¿qué muestra tendría menos sesgo horario?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Elegir asistentes al azar en distintas franjas horarias",
+        "Encuestar solamente a los puestos de comida",
+        "Consultar solo a quienes llegan primero",
+        "Entrevistar a quienes permanezcan hasta el cierre"
+      ],
+      "answer": "Elegir asistentes al azar en distintas franjas horarias",
+      "explanation": "Distribuir la selección entre los grupos pertinentes reduce el sesgo de observar solo una parte de la población."
+    },
+    {
+      "id": "NM2-MAT-B-23",
+      "subject": "MAT",
+      "code": "M14",
+      "prompt": "De 28 solicitudes, 14 llegaron por internet y 7 de ellas se resolvieron el mismo día. Entre las que llegaron por internet, ¿cuál fue la probabilidad de resolverse ese día?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "0,5",
+        "0,25",
+        "0,4",
+        "0,75"
+      ],
+      "answer": "0,5",
+      "explanation": "La condición restringe el denominador a las 14 solicitudes por internet. Se divide 7 por 14."
+    },
+    {
+      "id": "NM2-MAT-B-24",
+      "subject": "MAT",
+      "code": "M14",
+      "prompt": "En dos sorteos independientes, ¿cuál es la probabilidad de obtener un resultado con probabilidad 0,4 en el primero y otro con probabilidad 0,5 en el segundo?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "0,2",
+        "0,1",
+        "0,45",
+        "0,9"
+      ],
+      "answer": "0,2",
+      "explanation": "Para sucesos independientes se multiplican las probabilidades: 0,4 × 0,5."
+    },
+    {
+      "id": "NM2-MAT-B-25",
+      "subject": "MAT",
+      "code": "M09",
+      "prompt": "Un terreno rectangular tiene área de 77 m². Su largo supera en 4 m al ancho. Plantee una ecuación, encuentre el ancho y descarte la solución que no tiene sentido físico.",
+      "stimulus": "",
+      "type": "open",
+      "model": "Si x es el ancho, entonces x(x + 4) = 77. Se factoriza como (x − 7)(x + 11) = 0. El ancho es 7 m, pues la raíz negativa se descarta.",
+      "rubric": [
+        "Define la incógnita y plantea un producto de dimensiones.",
+        "Obtiene ambas raíces y descarta la longitud negativa."
+      ]
+    },
+    {
+      "id": "NM2-CIE-A-02",
+      "subject": "CIE",
+      "code": "C02",
+      "prompt": "¿Qué permite una respuesta inmunitaria más rápida ante un antígeno ya reconocido?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Las células de memoria inmunitaria",
+        "La producción habitual de glóbulos rojos",
+        "La coagulación en los vasos sanguíneos",
+        "La secreción de enzimas digestivas"
+      ],
+      "answer": "Las células de memoria inmunitaria",
+      "explanation": "Parte de la respuesta adaptativa genera linfocitos de memoria que pueden responder en una exposición posterior."
+    },
+    {
+      "id": "NM2-CIE-A-03",
+      "subject": "CIE",
+      "code": "C03",
+      "prompt": "¿Qué estructura renal constituye la unidad funcional que filtra y modifica el filtrado?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Nefrona",
+        "Glomérulo",
+        "Pelvis renal",
+        "Uréter"
+      ],
+      "answer": "Nefrona",
+      "explanation": "La nefrona comprende el glomérulo, donde comienza la filtración, y túbulos, donde el filtrado se modifica."
+    },
+    {
+      "id": "NM2-CIE-A-04",
+      "subject": "CIE",
+      "code": "C04",
+      "prompt": "¿Qué alteración se relaciona con una regulación insuficiente de la glucosa por la insulina?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La diabetes mellitus",
+        "La anemia ferropénica",
+        "La dermatitis por contacto",
+        "La miopía"
+      ],
+      "answer": "La diabetes mellitus",
+      "explanation": "La diabetes mellitus implica una alteración en la regulación de glucosa vinculada a la producción o acción de la insulina."
+    },
+    {
+      "id": "NM2-CIE-A-05",
+      "subject": "CIE",
+      "code": "C05",
+      "prompt": "¿En qué semana se duplicaron los registros respecto de la semana 1?",
+      "stimulus": "Registros de una enfermedad en un ejemplo simulado\nSem. 1: 12 | Sem. 2: 24 | Sem. 3: 18 | Sem. 4: 16",
+      "type": "choice",
+      "options": [
+        "Semana 2",
+        "Semana 1",
+        "Semana 3",
+        "Semana 4"
+      ],
+      "answer": "Semana 2",
+      "explanation": "El doble de 12 es 24, cifra registrada en la segunda semana."
+    },
+    {
+      "id": "NM2-CIE-A-06",
+      "subject": "CIE",
+      "code": "C06",
+      "prompt": "¿Qué proceso produce células reproductivas con la mitad del número de cromosomas?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La meiosis",
+        "La mitosis",
+        "La duplicación del ADN sin división",
+        "La fecundación"
+      ],
+      "answer": "La meiosis",
+      "explanation": "La meiosis reduce la dotación cromosómica y contribuye a la variación genética."
+    },
+    {
+      "id": "NM2-CIE-A-08",
+      "subject": "CIE",
+      "code": "C08",
+      "prompt": "En un circuito ideal, ¿qué ocurre con la corriente si se duplica la resistencia y se mantiene el voltaje?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Se reduce a la mitad",
+        "Aumenta al doble",
+        "Se mantiene igual",
+        "Se reduce a la cuarta parte"
+      ],
+      "answer": "Se reduce a la mitad",
+      "explanation": "La ley de Ohm expresa I = V/R para una resistencia óhmica."
+    },
+    {
+      "id": "NM2-CIE-A-09",
+      "subject": "CIE",
+      "code": "C09",
+      "prompt": "¿Qué función cumple un fusible correctamente dimensionado?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Interrumpe el circuito si circula demasiada corriente",
+        "Mantiene constante el voltaje de entrada",
+        "Aumenta la potencia disponible",
+        "Hace innecesaria la conexión a tierra"
+      ],
+      "answer": "Interrumpe el circuito si circula demasiada corriente",
+      "explanation": "El fusible abre el circuito ante una sobrecorriente."
+    },
+    {
+      "id": "NM2-CIE-A-10",
+      "subject": "CIE",
+      "code": "C10",
+      "prompt": "¿En qué situación puede inducirse una tensión en una bobina cercana a un imán?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Cuando cambia el flujo magnético a través de la bobina",
+        "Cuando imán y bobina están fijos y el flujo es constante",
+        "Cuando se elimina el imán y no hay campos",
+        "Solo si el imán toca la bobina"
+      ],
+      "answer": "Cuando cambia el flujo magnético a través de la bobina",
+      "explanation": "La inducción está asociada a un cambio de flujo magnético."
+    },
+    {
+      "id": "NM2-CIE-A-11",
+      "subject": "CIE",
+      "code": "C11",
+      "prompt": "Cada lámpara de una instalación doméstica funciona aunque se apague otra. ¿Qué conexión lo explica?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Ramas en paralelo",
+        "Un único camino en serie",
+        "Un circuito abierto antes de cada rama",
+        "Un conductor común sin diferencia de potencial"
+      ],
+      "answer": "Ramas en paralelo",
+      "explanation": "En paralelo cada rama tiene su propio camino y puede funcionar de forma independiente."
+    },
+    {
+      "id": "NM2-CIE-A-12",
+      "subject": "CIE",
+      "code": "C12",
+      "prompt": "Un timbre electromecánico mueve una pieza metálica al cerrar el circuito. ¿Qué fenómeno aprovecha?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La corriente en una bobina crea un campo magnético",
+        "La presión del aire aumenta el voltaje",
+        "La carcasa aumenta la masa de la pieza",
+        "El alambre pierde su resistencia por completo"
+      ],
+      "answer": "La corriente en una bobina crea un campo magnético",
+      "explanation": "La bobina funciona como electroimán mientras circula corriente."
+    },
+    {
+      "id": "NM2-CIE-A-13",
+      "subject": "CIE",
+      "code": "C13",
+      "prompt": "¿Qué explicación es compatible con la selección natural?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Rasgos heredables asociados a mayor reproducción pueden volverse más comunes",
+        "Cada individuo cambia su herencia por el esfuerzo que hace",
+        "Todas las variantes tienen idéntico éxito en cualquier ambiente",
+        "El ambiente garantiza que los cambios siempre serán beneficiosos"
+      ],
+      "answer": "Rasgos heredables asociados a mayor reproducción pueden volverse más comunes",
+      "explanation": "La selección cambia frecuencias de rasgos en poblaciones a lo largo de generaciones."
+    },
+    {
+      "id": "NM2-CIE-A-14",
+      "subject": "CIE",
+      "code": "C14",
+      "prompt": "¿Qué dedujo Rutherford de las desviaciones poco frecuentes pero grandes de partículas en su experimento?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La carga positiva y gran parte de la masa se concentran en un núcleo pequeño",
+        "Los átomos carecen de regiones vacías",
+        "Los electrones se ubican dentro del núcleo",
+        "La carga positiva se distribuye de forma uniforme por todo el átomo"
+      ],
+      "answer": "La carga positiva y gran parte de la masa se concentran en un núcleo pequeño",
+      "explanation": "Las grandes desviaciones eran compatibles con un centro pequeño, denso y cargado positivamente."
+    },
+    {
+      "id": "NM2-CIE-A-15",
+      "subject": "CIE",
+      "code": "C15",
+      "prompt": "Una partícula tiene 11 protones y 10 electrones. ¿Cómo se clasifica?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Catión de carga +1",
+        "Anión de carga −1",
+        "Átomo neutro",
+        "Molécula diatómica neutra"
+      ],
+      "answer": "Catión de carga +1",
+      "explanation": "Hay un protón más que electrones, por lo que la carga neta es +1."
+    },
+    {
+      "id": "NM2-CIE-A-16",
+      "subject": "CIE",
+      "code": "C16",
+      "prompt": "¿Qué caracteriza el enlace covalente entre dos átomos?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Compartir pares de electrones",
+        "Transferir el núcleo de un átomo",
+        "Compartir protones entre núcleos",
+        "Atraer iones sin compartir pares electrónicos"
+      ],
+      "answer": "Compartir pares de electrones",
+      "explanation": "El enlace covalente implica compartir electrones entre átomos."
+    },
+    {
+      "id": "NM2-CIE-A-17",
+      "subject": "CIE",
+      "code": "C17",
+      "prompt": "Las emisiones alfa y gamma tienen distinta capacidad de penetración. ¿Cuál suele penetrar más a través de la materia?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La radiación gamma",
+        "La radiación alfa",
+        "Ambas siempre penetran igual",
+        "La alfa porque contiene partículas con más masa"
+      ],
+      "answer": "La radiación gamma",
+      "explanation": "La radiación gamma suele ser más penetrante que las partículas alfa. El efecto depende de la exposición, entre otros factores."
+    },
+    {
+      "id": "NM2-CIE-A-18",
+      "subject": "CIE",
+      "code": "C18",
+      "prompt": "¿Qué tienen en común elementos del grupo 17 como flúor y cloro?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Siete electrones de valencia en los átomos neutros",
+        "El mismo número de protones",
+        "El mismo número de niveles electrónicos",
+        "La misma masa atómica"
+      ],
+      "answer": "Siete electrones de valencia en los átomos neutros",
+      "explanation": "En los halógenos, los átomos neutros presentan siete electrones en la capa de valencia."
+    },
+    {
+      "id": "NM2-CIE-A-19",
+      "subject": "CIE",
+      "code": "C19",
+      "prompt": "¿Qué molécula contiene un doble enlace entre átomos de carbono?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Eteno",
+        "Metano",
+        "Etano",
+        "Propano"
+      ],
+      "answer": "Eteno",
+      "explanation": "El eteno es un alqueno. Los otros tres ejemplos son alcanos."
+    },
+    {
+      "id": "NM2-CIE-A-20",
+      "subject": "CIE",
+      "code": "C20",
+      "prompt": "¿Qué grupo funcional identifica al ácido acético del vinagre?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Carboxilo (–COOH)",
+        "Éter (–O–)",
+        "Hidroxilo alcohólico (–OH)",
+        "Cetona (carbonilo interno)"
+      ],
+      "answer": "Carboxilo (–COOH)",
+      "explanation": "El ácido acético es un ácido carboxílico."
+    },
+    {
+      "id": "NM2-CIE-A-21",
+      "subject": "CIE",
+      "code": "C21",
+      "prompt": "¿Qué pareja corresponde, en ese orden, a un polímero natural y uno sintético?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Celulosa y polietileno",
+        "Polietileno y celulosa",
+        "Etanol y glucosa",
+        "Cloruro de sodio y agua"
+      ],
+      "answer": "Celulosa y polietileno",
+      "explanation": "La celulosa es producida por seres vivos y el polietileno se fabrica a partir de etileno."
+    },
+    {
+      "id": "NM2-CIE-A-23",
+      "subject": "CIE",
+      "code": "C09",
+      "prompt": "¿Qué pieza permite abrir o cerrar voluntariamente un circuito?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Un interruptor",
+        "Un conductor fijo",
+        "Un aislante de recubrimiento",
+        "Una resistencia fija"
+      ],
+      "answer": "Un interruptor",
+      "explanation": "El interruptor cambia el estado de conexión del circuito."
+    },
+    {
+      "id": "NM2-CIE-A-24",
+      "subject": "CIE",
+      "code": "C01",
+      "prompt": "Describa qué ocurre cuando el cuerpo se enfría y explique cómo una respuesta ayuda a estabilizar la temperatura.",
+      "stimulus": "",
+      "type": "open",
+      "model": "El descenso es detectado por sensores térmicos. Los temblores pueden producir calor y la menor circulación cerca de la piel puede reducir su pérdida.",
+      "rubric": [
+        "Describe un cambio que activa la regulación térmica.",
+        "Explica cómo una respuesta contrarresta el descenso."
+      ]
+    },
+    {
+      "id": "NM2-CIE-A-25",
+      "subject": "CIE",
+      "code": "C10",
+      "prompt": "Una persona acerca un imán a una bobina y después lo deja quieto. Explique cuándo puede haber una tensión inducida.",
+      "stimulus": "",
+      "type": "open",
+      "model": "Mientras se mueve el imán cambia el flujo magnético que atraviesa la bobina y puede inducirse tensión. Si queda inmóvil y el flujo es constante, cesa ese efecto.",
+      "rubric": [
+        "Identifica el cambio de flujo durante el movimiento.",
+        "Distingue la etapa con flujo variable de la etapa con flujo constante."
+      ]
+    },
+    {
+      "id": "NM2-CIE-B-01",
+      "subject": "CIE",
+      "code": "C01",
+      "prompt": "Después de perder agua por sudor, ¿qué respuesta ayuda a conservar agua?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Una mayor reabsorción de agua en los riñones",
+        "Una filtración sin reabsorción",
+        "Una menor reabsorción en los túbulos",
+        "Una mayor eliminación de agua en la orina"
+      ],
+      "answer": "Una mayor reabsorción de agua en los riñones",
+      "explanation": "La regulación hormonal favorece la reabsorción de agua cuando el organismo la necesita."
+    },
+    {
+      "id": "NM2-CIE-B-02",
+      "subject": "CIE",
+      "code": "C02",
+      "prompt": "¿Cuál es un ejemplo de barrera de primera línea frente a microorganismos?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La piel intacta",
+        "Un anticuerpo específico en sangre",
+        "Un linfocito de memoria",
+        "Un linfocito T activado"
+      ],
+      "answer": "La piel intacta",
+      "explanation": "La piel intacta es una barrera física de defensa inespecífica."
+    },
+    {
+      "id": "NM2-CIE-B-03",
+      "subject": "CIE",
+      "code": "C03",
+      "prompt": "¿Qué componente detecta un cambio de temperatura y puede iniciar una señal nerviosa?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Un receptor sensorial",
+        "Un efector muscular",
+        "Un glóbulo rojo",
+        "Una glándula sudorípara"
+      ],
+      "answer": "Un receptor sensorial",
+      "explanation": "El receptor detecta el estímulo. La glándula o el músculo pueden ejecutar la respuesta."
+    },
+    {
+      "id": "NM2-CIE-B-04",
+      "subject": "CIE",
+      "code": "C04",
+      "prompt": "Una respuesta exagerada ante polen o polvo corresponde a una alteración de ¿qué sistema?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Inmunitario",
+        "Óseo",
+        "Renal",
+        "Respiratorio como regulador hormonal"
+      ],
+      "answer": "Inmunitario",
+      "explanation": "Una alergia es una reacción del sistema inmunitario a una sustancia normalmente inofensiva."
+    },
+    {
+      "id": "NM2-CIE-B-05",
+      "subject": "CIE",
+      "code": "C05",
+      "prompt": "¿Qué dato adicional permite comparar las tasas entre comunas?",
+      "stimulus": "Registros simulados del mismo período\nComuna A: 80 casos | Comuna B: 40 casos",
+      "type": "choice",
+      "options": [
+        "La población de cada comuna en el período",
+        "El total de comunas de la región",
+        "La distancia entre las comunas",
+        "El número de semanas del año anterior"
+      ],
+      "answer": "La población de cada comuna en el período",
+      "explanation": "Las cantidades de casos deben compararse con la población de la cual provienen."
+    },
+    {
+      "id": "NM2-CIE-B-06",
+      "subject": "CIE",
+      "code": "C06",
+      "prompt": "¿Cómo se relacionan un gen y un cromosoma?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Un cromosoma contiene muchos genes",
+        "Un cromosoma es una parte de un solo gen",
+        "Un gen está formado por células",
+        "Cada cromosoma contiene exactamente un gen"
+      ],
+      "answer": "Un cromosoma contiene muchos genes",
+      "explanation": "El ADN de un cromosoma contiene muchos genes, además de otras regiones.",
+      "previousAnswer": "Un gen es un segmento de ADN ubicado en un cromosoma"
+    },
+    {
+      "id": "NM2-CIE-B-07",
+      "subject": "CIE",
+      "code": "C07",
+      "prompt": "Un cuerpo flota inmóvil en agua. ¿Cómo se comparan el empuje vertical y el peso?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "El empuje iguala al peso y apunta en sentido contrario",
+        "El empuje es nulo porque el cuerpo flota",
+        "El peso supera siempre al empuje",
+        "Tienen igual magnitud y el mismo sentido"
+      ],
+      "answer": "El empuje iguala al peso y apunta en sentido contrario",
+      "explanation": "Si flota en equilibrio y solo actúan estas fuerzas, su suma vertical es cero."
+    },
+    {
+      "id": "NM2-CIE-B-08",
+      "subject": "CIE",
+      "code": "C08",
+      "prompt": "¿Qué magnitud se mide en amperios?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La intensidad de corriente",
+        "La resistencia eléctrica",
+        "La diferencia de potencial",
+        "La energía eléctrica"
+      ],
+      "answer": "La intensidad de corriente",
+      "explanation": "Los amperios miden corriente. Los voltios miden potencial y los ohmios, resistencia."
+    },
+    {
+      "id": "NM2-CIE-B-09",
+      "subject": "CIE",
+      "code": "C09",
+      "prompt": "¿Por qué el recubrimiento plástico de un cable puede contribuir a la seguridad?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Actúa como aislante del conductor interno",
+        "Almacena la corriente que excede la capacidad",
+        "Genera un campo que baja el voltaje",
+        "Cumple la función de un interruptor automático"
+      ],
+      "answer": "Actúa como aislante del conductor interno",
+      "explanation": "El material aislante dificulta el contacto eléctrico con el conductor."
+    },
+    {
+      "id": "NM2-CIE-B-10",
+      "subject": "CIE",
+      "code": "C10",
+      "prompt": "¿Qué sucede al aproximar dos polos norte de imanes permanentes?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Los imanes se repelen",
+        "Se atraen",
+        "Pierden el magnetismo de inmediato",
+        "No aparecen fuerzas entre ellos"
+      ],
+      "answer": "Los imanes se repelen",
+      "explanation": "Los polos iguales se repelen. Los polos opuestos se atraen.",
+      "previousAnswer": "Ocurre una repulsión entre los polos"
+    },
+    {
+      "id": "NM2-CIE-B-12",
+      "subject": "CIE",
+      "code": "C12",
+      "prompt": "¿En qué se basa la conversión principal de un generador eléctrico giratorio?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "En inducir tensión al variar el flujo magnético",
+        "En transformar en calor toda la energía mecánica",
+        "En acumular presión en los conductores",
+        "En impedir el movimiento relativo entre el campo y la bobina"
+      ],
+      "answer": "En inducir tensión al variar el flujo magnético",
+      "explanation": "La rotación permite variar el flujo magnético y convertir parte de la energía mecánica en eléctrica."
+    },
+    {
+      "id": "NM2-CIE-B-13",
+      "subject": "CIE",
+      "code": "C13",
+      "prompt": "Las extremidades de varios vertebrados tienen el mismo patrón óseo básico con funciones diferentes. ¿Qué sugieren?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Un ancestro común",
+        "Una ausencia de parentesco",
+        "Que todas las especies viven en el mismo ambiente",
+        "Que las funciones actuales son idénticas"
+      ],
+      "answer": "Un ancestro común",
+      "explanation": "Las estructuras homólogas apoyan la idea de origen común con modificaciones en distintos linajes."
+    },
+    {
+      "id": "NM2-CIE-B-14",
+      "subject": "CIE",
+      "code": "C14",
+      "prompt": "¿Qué rasgo distingue al modelo de Bohr de una descripción sin niveles cuantizados?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Los electrones ocupan niveles de energía discretos",
+        "Los electrones están unidos a protones en el núcleo",
+        "El núcleo contiene electrones en capas",
+        "Los electrones no interactúan con la energía"
+      ],
+      "answer": "Los electrones ocupan niveles de energía discretos",
+      "explanation": "El modelo de Bohr usa niveles permitidos para describir los estados electrónicos."
+    },
+    {
+      "id": "NM2-CIE-B-15",
+      "subject": "CIE",
+      "code": "C15",
+      "prompt": "¿Cuál de estas expresiones representa una molécula neutra formada por dos átomos?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "O₂",
+        "Ca²⁺",
+        "Cl⁻",
+        "Ne"
+      ],
+      "answer": "O₂",
+      "explanation": "O₂ contiene dos átomos unidos. Las dos especies con carga son iones y Ne representa un átomo de neón."
+    },
+    {
+      "id": "NM2-CIE-B-16",
+      "subject": "CIE",
+      "code": "C16",
+      "prompt": "¿Qué mantiene unido un cristal iónico como el cloruro de sodio?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La atracción electrostática entre iones de signo opuesto",
+        "La presencia de moléculas no polares aisladas",
+        "Un intercambio de neutrones entre los iones",
+        "Una red de enlaces covalentes C–C"
+      ],
+      "answer": "La atracción electrostática entre iones de signo opuesto",
+      "explanation": "En un cristal iónico, los cationes y aniones se mantienen en una red por atracción electrostática."
+    },
+    {
+      "id": "NM2-CIE-B-17",
+      "subject": "CIE",
+      "code": "C17",
+      "prompt": "Al evaluar exposición externa a radiación ionizante, ¿qué conjunto sirve para estimar mejor el riesgo?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Tipo de emisión, intensidad y tiempo de exposición",
+        "Color de la fuente y nombre del material",
+        "Masa total del recinto sin conocer la emisión",
+        "Temperatura ambiente como único dato"
+      ],
+      "answer": "Tipo de emisión, intensidad y tiempo de exposición",
+      "explanation": "El tipo de radiación y la dosis recibida son relevantes. La intensidad y la duración influyen en la exposición."
+    },
+    {
+      "id": "NM2-CIE-B-19",
+      "subject": "CIE",
+      "code": "C19",
+      "prompt": "¿Qué distingue al etino del etano?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "El etino tiene un triple enlace carbono–carbono",
+        "El etino tiene un grupo carboxilo",
+        "El etino tiene un solo átomo de carbono",
+        "El etino es un polímero"
+      ],
+      "answer": "El etino tiene un triple enlace carbono–carbono",
+      "explanation": "Etino y etano tienen dos carbonos. Los diferencia el tipo de enlace y la cantidad de hidrógenos."
+    },
+    {
+      "id": "NM2-CIE-B-20",
+      "subject": "CIE",
+      "code": "C20",
+      "prompt": "¿Qué grupo funcional se identifica en el etanol?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Hidroxilo (–OH)",
+        "Carboxilo (–COOH)",
+        "Aldehído (–CHO)",
+        "Amina (–NH₂)"
+      ],
+      "answer": "Hidroxilo (–OH)",
+      "explanation": "El etanol pertenece a los alcoholes, que en este caso tienen un grupo –OH unido a carbono saturado."
+    },
+    {
+      "id": "NM2-CIE-B-21",
+      "subject": "CIE",
+      "code": "C21",
+      "prompt": "¿Qué diferencia al almidón de la glucosa en términos estructurales?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "El almidón contiene muchas unidades derivadas de glucosa enlazadas",
+        "La glucosa tiene la misma longitud molecular que el almidón",
+        "El almidón no contiene carbono",
+        "La glucosa está formada por múltiples cadenas de almidón"
+      ],
+      "answer": "El almidón contiene muchas unidades derivadas de glucosa enlazadas",
+      "explanation": "El almidón es un polisacárido, un polímero cuyos componentes derivan de la glucosa."
+    },
+    {
+      "id": "NM2-CIE-B-22",
+      "subject": "CIE",
+      "code": "C06",
+      "prompt": "¿Qué ocurre normalmente en la fase S antes de una mitosis?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Se duplica el ADN",
+        "Se reduce a la mitad el número de cromosomas",
+        "Se fusionan dos células",
+        "Se separan las cromátidas hacia polos opuestos"
+      ],
+      "answer": "Se duplica el ADN",
+      "explanation": "La fase S produce copias del ADN. La separación de cromátidas ocurre más tarde."
+    },
+    {
+      "id": "NM2-CIE-B-23",
+      "subject": "CIE",
+      "code": "C07",
+      "prompt": "¿Qué magnitud se obtiene al dividir una fuerza perpendicular a una superficie por el área de contacto?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Presión",
+        "Densidad",
+        "Masa",
+        "Energía"
+      ],
+      "answer": "Presión",
+      "explanation": "En condiciones uniformes, la presión media se obtiene dividiendo fuerza normal por área."
+    },
+    {
+      "id": "NM2-CIE-B-24",
+      "subject": "CIE",
+      "code": "C01",
+      "prompt": "Explique cómo el páncreas contribuye a normalizar la glucosa después de una comida.",
+      "stimulus": "",
+      "type": "open",
+      "model": "El alza de glucosa estimula la liberación de insulina. Esta señal favorece el ingreso de glucosa a ciertos tejidos y su almacenamiento, ayudando a reducir la glucosa en sangre.",
+      "rubric": [
+        "Identifica la insulina como señal ante el aumento de glucosa.",
+        "Vincula la acción de la insulina con el retorno hacia un nivel regulado."
+      ]
+    },
+    {
+      "id": "NM2-CIE-B-25",
+      "subject": "CIE",
+      "code": "C05",
+      "prompt": "En un registro simulado, los casos suben de 25 a 40. ¿Cuál es el aumento absoluto? Explique por qué la cifra por sí sola no permite establecer la causa.",
+      "stimulus": "",
+      "type": "open",
+      "model": "El aumento absoluto es de 15 casos. La serie muestra un cambio, pero no permite atribuirlo a una causa sin más datos, como población, criterios de registro y otros factores.",
+      "rubric": [
+        "Calcula 40 − 25.",
+        "Distingue un patrón en los datos de una explicación causal."
+      ]
+    },
+    {
+      "id": "NM2-SOC-A-02",
+      "subject": "SOC",
+      "code": "S02",
+      "prompt": "¿Por qué la rivalidad entre Estados Unidos y la URSS se describió como un orden bipolar?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Había dos polos con alianzas rivales",
+        "Un organismo internacional gobernó a ambas potencias",
+        "Todos los países adoptaron un solo sistema económico",
+        "Europa dejó de relacionarse con los dos bloques"
+      ],
+      "answer": "Había dos polos con alianzas rivales",
+      "explanation": "La bipolaridad alude a la concentración de poder en dos polos enfrentados.",
+      "previousAnswer": "Dos centros de poder organizaron bloques con alianzas rivales"
+    },
+    {
+      "id": "NM2-SOC-A-03",
+      "subject": "SOC",
+      "code": "S03",
+      "prompt": "Delegaciones de varios países discuten una resolución frente a un conflicto. ¿Qué función de la ONU ilustra ese caso?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Facilitar la cooperación y la negociación internacional",
+        "Sustituir a todos los congresos nacionales",
+        "Fijar los salarios de cada país",
+        "Administrar directamente las elecciones de todos los Estados"
+      ],
+      "answer": "Facilitar la cooperación y la negociación internacional",
+      "explanation": "La ONU facilita el diálogo y la coordinación entre Estados."
+    },
+    {
+      "id": "NM2-SOC-A-04",
+      "subject": "SOC",
+      "code": "S04",
+      "prompt": "¿Qué cambio del orden mundial se asocia a la desaparición de la URSS en 1991?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Primacía de EE. UU. tras el fin de la bipolaridad",
+        "El nacimiento inmediato de dos nuevos bloques idénticos",
+        "El comienzo de la Segunda Guerra Mundial",
+        "La desaparición de organismos multilaterales"
+      ],
+      "answer": "Primacía de EE. UU. tras el fin de la bipolaridad",
+      "explanation": "Se desintegró uno de los dos polos y Estados Unidos quedó con una posición predominante.",
+      "previousAnswer": "El debilitamiento de la bipolaridad y la primacía estadounidense"
+    },
+    {
+      "id": "NM2-SOC-A-05",
+      "subject": "SOC",
+      "code": "S05",
+      "prompt": "Una cooperativa coordina pedidos mediante videollamadas y su despacho mediante rutas registradas en línea. ¿Qué muestra el ejemplo?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La interconexión digital puede coordinar flujos físicos",
+        "Los bienes se pueden transportar solo de forma virtual",
+        "Todas las localidades pasan a tener la misma conectividad",
+        "La logística se vuelve innecesaria al usar internet"
+      ],
+      "answer": "La interconexión digital puede coordinar flujos físicos",
+      "explanation": "La comunicación digital permite coordinar el movimiento físico de bienes."
+    },
+    {
+      "id": "NM2-SOC-A-06",
+      "subject": "SOC",
+      "code": "S06",
+      "prompt": "Recetas difundidas por redes viajan con migrantes y se adaptan a ingredientes locales. ¿Qué proceso se observa?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Circulación y adaptación de prácticas culturales",
+        "Aislamiento de tradiciones entre países",
+        "Desaparición automática de toda cultura local",
+        "Uniformidad total de los ingredientes"
+      ],
+      "answer": "Circulación y adaptación de prácticas culturales",
+      "explanation": "Los medios y la movilidad difunden prácticas, que también cambian al llegar a otros lugares."
+    },
+    {
+      "id": "NM2-SOC-A-08",
+      "subject": "SOC",
+      "code": "S08",
+      "prompt": "¿Qué implica para un país firmar un tratado que reduce aranceles para ciertos productos?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Hay acceso preferente y obligaciones pactadas",
+        "El país renuncia automáticamente a todas sus leyes",
+        "Se impide comerciar con cualquier tercer país",
+        "Las empresas quedan obligadas a vender al mismo precio"
+      ],
+      "answer": "Hay acceso preferente y obligaciones pactadas",
+      "explanation": "El tratado abre acceso preferente y restringe algunas decisiones en los términos pactados.",
+      "previousAnswer": "Se amplía el acceso mutuo y surgen compromisos sobre ciertas decisiones comerciales"
+    },
+    {
+      "id": "NM2-SOC-A-09",
+      "subject": "SOC",
+      "code": "S09",
+      "prompt": "Dos barrios tienen ingresos similares, pero uno está más lejos de los servicios de salud. ¿Qué dimensión de la desigualdad revela el caso?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "El acceso territorial a servicios",
+        "La productividad por hora en cada barrio",
+        "La distribución de idiomas en el país",
+        "La tasa nacional de natalidad"
+      ],
+      "answer": "El acceso territorial a servicios",
+      "explanation": "La distancia y conectividad afectan el acceso efectivo, incluso con ingresos similares."
+    },
+    {
+      "id": "NM2-SOC-A-10",
+      "subject": "SOC",
+      "code": "S10",
+      "prompt": "El municipio conserva la propiedad de una planta de agua, pero contrata a una empresa para mantenerla. ¿Qué distinción es correcta?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Contratar el servicio no cambia al dueño",
+        "La planta pasa automáticamente a propiedad privada",
+        "La contratación vuelve innecesaria la regulación",
+        "El municipio deja de tener responsabilidades por firmar el contrato"
+      ],
+      "answer": "Contratar el servicio no cambia al dueño",
+      "explanation": "Contratar una tarea a un privado no equivale por sí solo a vender el activo.",
+      "previousAnswer": "La contratación del servicio y la propiedad de la planta son decisiones distintas"
+    },
+    {
+      "id": "NM2-SOC-A-11",
+      "subject": "SOC",
+      "code": "S11",
+      "prompt": "En una región aumenta el empleo en logística, salud y atención al cliente. ¿Qué cambio ilustra principalmente?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Crece el peso del empleo en servicios",
+        "Una concentración exclusiva en agricultura",
+        "Una caída automática de todo empleo especializado",
+        "Una sustitución de los servicios por minería"
+      ],
+      "answer": "Crece el peso del empleo en servicios",
+      "explanation": "El aumento relativo del sector servicios se conoce como terciarización.",
+      "previousAnswer": "Una mayor participación de los servicios en el empleo"
+    },
+    {
+      "id": "NM2-SOC-A-12",
+      "subject": "SOC",
+      "code": "S12",
+      "prompt": "En una economía de mercado, ¿qué medida ilustra una función reguladora del Estado?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Exigir condiciones de seguridad en los productos vendidos",
+        "Decidir todos los precios y cantidades sin excepción",
+        "Eliminar todos los intercambios privados",
+        "Reemplazar toda empresa por una oficina estatal"
+      ],
+      "answer": "Exigir condiciones de seguridad en los productos vendidos",
+      "explanation": "Las reglas de seguridad regulan el mercado sin suprimir el intercambio."
+    },
+    {
+      "id": "NM2-SOC-A-13",
+      "subject": "SOC",
+      "code": "S13",
+      "prompt": "¿Cuánto aumentó la población total con los siguientes datos del año?",
+      "stimulus": "Nacimientos: 900 · Defunciones: 650 · Llegadas: 330 · Salidas: 180",
+      "type": "choice",
+      "options": [
+        "400 personas",
+        "150 personas",
+        "250 personas",
+        "650 personas"
+      ],
+      "answer": "400 personas",
+      "explanation": "El saldo natural es 900 − 650 = 250 y el migratorio es 330 − 180 = 150. Juntos suman 400."
+    },
+    {
+      "id": "NM2-SOC-A-14",
+      "subject": "SOC",
+      "code": "S14",
+      "prompt": "Una localidad de menor densidad provee hortalizas a una ciudad, donde sus habitantes también acceden a servicios especializados. ¿Qué se observa?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Un vínculo de intercambio entre zonas urbanas y rurales",
+        "Zonas sin ninguna relación económica",
+        "Una red de actividades exclusivamente industriales",
+        "Un cambio que vuelve rural al centro urbano"
+      ],
+      "answer": "Un vínculo de intercambio entre zonas urbanas y rurales",
+      "explanation": "Los asentamientos pueden complementar su producción y sus servicios."
+    },
+    {
+      "id": "NM2-SOC-A-15",
+      "subject": "SOC",
+      "code": "S15",
+      "prompt": "La periferia crece con viviendas lejos de los empleos y poco transporte. ¿Qué consecuencia es razonable esperar?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Aumento del tiempo medio de traslado",
+        "Caída automática del costo de desplazarse",
+        "Desaparición de diferencias entre barrios",
+        "Menor distancia media hasta el empleo"
+      ],
+      "answer": "Aumento del tiempo medio de traslado",
+      "explanation": "Distancias mayores y escasez de transporte tienden a alargar los viajes."
+    },
+    {
+      "id": "NM2-SOC-A-16",
+      "subject": "SOC",
+      "code": "S16",
+      "prompt": "En una cuenca, aumenta la extracción de agua para producción y hay menos caudal aguas abajo. ¿Qué criterio sirve para evaluar el impacto?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Comparar caudal disponible y uso del agua",
+        "Contar solamente las empresas que pagan tributos",
+        "Medir únicamente la extensión de las carreteras",
+        "Suponer que toda extracción es igual en cualquier estación"
+      ],
+      "answer": "Comparar caudal disponible y uso del agua",
+      "explanation": "El análisis debe comparar los usos con el agua efectivamente disponible en la cuenca.",
+      "previousAnswer": "Comparar la demanda y el caudal disponible en distintos momentos"
+    },
+    {
+      "id": "NM2-SOC-A-17",
+      "subject": "SOC",
+      "code": "S02",
+      "prompt": "¿Qué rasgo ayuda a explicar el alcance mundial de la Segunda Guerra Mundial?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La participación de alianzas en varios continentes",
+        "La ausencia de colonias involucradas",
+        "La concentración del conflicto en una sola ciudad",
+        "La falta de alianzas internacionales"
+      ],
+      "answer": "La participación de alianzas en varios continentes",
+      "explanation": "La guerra involucró alianzas, territorios y operaciones distribuidos en varios continentes."
+    },
+    {
+      "id": "NM2-SOC-A-18",
+      "subject": "SOC",
+      "code": "S03",
+      "prompt": "¿Qué iniciativa es un ejemplo de cooperación vinculada a la ONU?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Coordinar ayuda humanitaria entre Estados y agencias",
+        "Fijar el precio municipal del agua",
+        "Dictar reglamentos internos de cada comercio local",
+        "Ceder a una ciudad la política exterior de todos los países"
+      ],
+      "answer": "Coordinar ayuda humanitaria entre Estados y agencias",
+      "explanation": "La cooperación multilateral establece mecanismos conjuntos entre Estados sin sustituir permanentemente a sus autoridades."
+    },
+    {
+      "id": "NM2-SOC-A-19",
+      "subject": "SOC",
+      "code": "S07",
+      "prompt": "¿Cuál puede ser un efecto de la inversión extranjera directa en una región?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Empleos y efectos según los vínculos locales",
+        "Toda la producción deja de realizarse en la región",
+        "Todas las ganancias se distribuyen por igual entre residentes",
+        "Desaparecen las empresas proveedoras por definición"
+      ],
+      "answer": "Empleos y efectos según los vínculos locales",
+      "explanation": "La actividad transnacional conecta economías y sus efectos dependen de las operaciones y de las relaciones con el territorio.",
+      "previousAnswer": "Generación de empleos junto con impactos que dependen de los vínculos locales"
+    },
+    {
+      "id": "NM2-SOC-A-20",
+      "subject": "SOC",
+      "code": "S09",
+      "prompt": "Un mapa muestra hospitalizaciones más altas en una zona. ¿Qué comparación mejora el análisis?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La tasa por población y las características de cada lugar",
+        "Solo el número absoluto de hospitales en el país",
+        "El color con que fue impreso cada sector",
+        "La cantidad de regiones sin considerar su población"
+      ],
+      "answer": "La tasa por población y las características de cada lugar",
+      "explanation": "La distribución de riesgos y recursos varía entre grupos sociales, sectores laborales y territorios.",
+      "visual": {
+        "kind": "area-map",
+        "title": "Hospitalizaciones por zona",
+        "unit": "hospitalizaciones",
+        "areas": [
+          {
+            "label": "Zona norte",
+            "value": 36
+          },
+          {
+            "label": "Zona central",
+            "value": 81
+          },
+          {
+            "label": "Zona sur",
+            "value": 55
+          }
+        ]
+      }
+    },
+    {
+      "id": "NM2-SOC-A-21",
+      "subject": "SOC",
+      "code": "S12",
+      "prompt": "¿Qué rasgo caracterizó la economía feudal europea?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La dependencia de la tierra y las obligaciones entre señores y campesinos",
+        "El predominio del trabajo asalariado industrial",
+        "La circulación mundial por comercio digital",
+        "La ausencia de obligaciones asociadas a la tierra"
+      ],
+      "answer": "La dependencia de la tierra y las obligaciones entre señores y campesinos",
+      "explanation": "Los sistemas se distinguen por cómo organizan el trabajo, asignan recursos y definen la propiedad o el control de la producción."
+    },
+    {
+      "id": "NM2-SOC-A-23",
+      "subject": "SOC",
+      "code": "S14",
+      "prompt": "¿Cuál es un dato adecuado para caracterizar el predominio urbano?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La proporción de habitantes que vive en centros urbanos",
+        "La superficie total de caminos sin datos de población",
+        "La cantidad de nombres de comunas del mapa",
+        "La proporción de suelo cultivado sin datos de residencia"
+      ],
+      "answer": "La proporción de habitantes que vive en centros urbanos",
+      "explanation": "El éxodo rural se relaciona con la distribución de oportunidades. La urbanización se observa en la residencia efectiva de la población."
+    },
+    {
+      "id": "NM2-SOC-A-24",
+      "subject": "SOC",
+      "code": "S08",
+      "prompt": "Un acuerdo otorga acceso preferente a productos de un país, pero fija límites a sus futuros aranceles. Explique un beneficio y un compromiso.",
+      "stimulus": "",
+      "type": "open",
+      "model": "El acceso preferente puede mejorar las posibilidades de exportar. El país debe respetar los aranceles comprometidos y tiene menos margen de decisión unilateral en los rubros pactados.",
+      "rubric": [
+        "Distingue un beneficio comercial de un compromiso.",
+        "Explica cómo el compromiso afecta el margen de decisión."
+      ]
+    },
+    {
+      "id": "NM2-SOC-A-25",
+      "subject": "SOC",
+      "code": "S16",
+      "prompt": "En una comuna, una actividad productiva crea empleo y coincide con una baja en la calidad del agua. Proponga dos indicadores y explique por qué la coincidencia temporal no demuestra por sí sola la causa.",
+      "stimulus": "",
+      "type": "open",
+      "model": "Se podrían medir empleos locales y parámetros de calidad del agua en distintos lugares y fechas. Para evaluar causalidad hay que considerar fuentes alternativas y comparar con mediciones previas o lugares de referencia.",
+      "rubric": [
+        "Propone un indicador económico y uno ambiental.",
+        "Distingue coincidencia temporal de evidencia causal."
+      ]
+    },
+    {
+      "id": "NM2-SOC-B-01",
+      "subject": "SOC",
+      "code": "S01",
+      "prompt": "¿Cuál secuencia está ordenada desde el hecho más temprano al más tardío?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "ONU → Revolución cubana → disolución de la URSS",
+        "Revolución cubana → ONU → disolución de la URSS",
+        "Disolución de la URSS → ONU → Revolución cubana",
+        "ONU → disolución de la URSS → Revolución cubana"
+      ],
+      "answer": "ONU → Revolución cubana → disolución de la URSS",
+      "explanation": "Los hechos ocurrieron en 1945, 1959 y 1991, respectivamente.",
+      "previousAnswer": "Creación de la ONU → Revolución cubana → disolución de la URSS"
+    },
+    {
+      "id": "NM2-SOC-B-02",
+      "subject": "SOC",
+      "code": "S02",
+      "prompt": "Después de la Segunda Guerra Mundial, ¿qué proceso ejemplifica la independencia de Ghana en 1957?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La descolonización en África",
+        "La reunificación de Alemania",
+        "La expansión del bloque soviético europeo",
+        "La formación de la Sociedad de Naciones"
+      ],
+      "answer": "La descolonización en África",
+      "explanation": "La independencia de Ghana es parte del proceso de descolonización africana."
+    },
+    {
+      "id": "NM2-SOC-B-03",
+      "subject": "SOC",
+      "code": "S03",
+      "prompt": "¿Por qué la creación de la ONU en 1945 se vincula al fin de la Segunda Guerra Mundial?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Buscó crear mecanismos de cooperación y seguridad colectiva",
+        "Se creó para reemplazar el comercio por autosuficiencia nacional",
+        "Buscó dirigir la política interna de todos los países",
+        "Fue una alianza exclusiva entre dos potencias"
+      ],
+      "answer": "Buscó crear mecanismos de cooperación y seguridad colectiva",
+      "explanation": "La posguerra impulsó la creación de un marco multilateral para cooperación y paz."
+    },
+    {
+      "id": "NM2-SOC-B-04",
+      "subject": "SOC",
+      "code": "S04",
+      "prompt": "¿Qué situación representa el debilitamiento de los gobiernos socialistas de Europa oriental hacia 1989?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Caída del Muro y cambios de régimen",
+        "La creación del Pacto de Varsovia en 1955",
+        "El bloqueo de Berlín iniciado en 1948",
+        "El lanzamiento del Sputnik en 1957"
+      ],
+      "answer": "Caída del Muro y cambios de régimen",
+      "explanation": "Los cambios de 1989 aceleraron la transformación del orden político en Europa del Este.",
+      "previousAnswer": "Transiciones políticas y caída del Muro de Berlín"
+    },
+    {
+      "id": "NM2-SOC-B-05",
+      "subject": "SOC",
+      "code": "S05",
+      "prompt": "Un mapa muestra que una zona rural tiene poca cobertura de internet pese a la expansión nacional. ¿Qué conclusión se sostiene?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La interconexión puede crecer de forma desigual",
+        "Las redes digitales llegan al mismo tiempo a todos los hogares",
+        "La población rural desapareció del mapa",
+        "El acceso a internet carece de relación con la ubicación"
+      ],
+      "answer": "La interconexión puede crecer de forma desigual",
+      "explanation": "La conectividad depende, entre otros factores, de la infraestructura y su distribución territorial.",
+      "visual": {
+        "kind": "area-map",
+        "title": "Hogares con internet por zona",
+        "unit": "% de hogares",
+        "areas": [
+          {
+            "label": "Centro urbano",
+            "value": 88
+          },
+          {
+            "label": "Periferia",
+            "value": 70
+          },
+          {
+            "label": "Sector rural",
+            "value": 38
+          }
+        ]
+      }
+    },
+    {
+      "id": "NM2-SOC-B-06",
+      "subject": "SOC",
+      "code": "S06",
+      "prompt": "¿Cómo pueden el streaming y el transporte internacional influir en el consumo cultural?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Amplían el acceso y la circulación de contenidos y bienes",
+        "Eliminan toda diferencia entre públicos locales",
+        "Impiden reinterpretar los contenidos extranjeros",
+        "Reemplazan por completo la producción cultural local"
+      ],
+      "answer": "Amplían el acceso y la circulación de contenidos y bienes",
+      "explanation": "Ambos canales facilitan la circulación de productos, prácticas y referencias culturales."
+    },
+    {
+      "id": "NM2-SOC-B-07",
+      "subject": "SOC",
+      "code": "S07",
+      "prompt": "¿Qué organismo ofrece apoyo financiero y asesoría macroeconómica a países con dificultades externas?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Fondo Monetario Internacional",
+        "Organización Internacional del Trabajo",
+        "Organización Mundial de la Salud",
+        "Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura"
+      ],
+      "answer": "Fondo Monetario Internacional",
+      "explanation": "El FMI puede aportar financiamiento y asesoría frente a problemas macroeconómicos o de balanza de pagos."
+    },
+    {
+      "id": "NM2-SOC-B-08",
+      "subject": "SOC",
+      "code": "S08",
+      "prompt": "Varios países acuerdan un arancel común frente a países externos. ¿Qué cambia respecto de decidirlo individualmente?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Deben coordinar parte de su política comercial",
+        "Los gobiernos dejan de existir como Estados",
+        "Se elimina el comercio dentro del acuerdo",
+        "Cada país puede cambiar por separado el arancel pactado"
+      ],
+      "answer": "Deben coordinar parte de su política comercial",
+      "explanation": "Un arancel común exige coordinar las decisiones comerciales abarcadas por el acuerdo.",
+      "previousAnswer": "Parte de la política comercial requiere coordinación entre miembros"
+    },
+    {
+      "id": "NM2-SOC-B-09",
+      "subject": "SOC",
+      "code": "S09",
+      "prompt": "En una sequía, una zona pierde cosechas y aumenta el precio local de los alimentos. ¿Qué relación ilustra?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Un problema ambiental puede afectar ingresos y seguridad alimentaria",
+        "Los precios explican por sí solos la falta de lluvia",
+        "La agricultura no depende de la disponibilidad de agua",
+        "El acceso a alimentos mejora automáticamente con menor oferta"
+      ],
+      "answer": "Un problema ambiental puede afectar ingresos y seguridad alimentaria",
+      "explanation": "La escasez de agua puede reducir producción, afectar ingresos y encarecer alimentos."
+    },
+    {
+      "id": "NM2-SOC-B-10",
+      "subject": "SOC",
+      "code": "S10",
+      "prompt": "¿Qué describe mejor la diferencia entre trabajo y empleo remunerado?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Hay trabajo con y sin remuneración",
+        "Todo trabajo se realiza por un contrato de empleo formal",
+        "El empleo remunerado incluye solo trabajo voluntario",
+        "El trabajo de cuidado nunca genera un servicio"
+      ],
+      "answer": "Hay trabajo con y sin remuneración",
+      "explanation": "El trabajo es una categoría más amplia que el empleo remunerado.",
+      "previousAnswer": "El trabajo incluye actividades productivas que pueden realizarse sin pago"
+    },
+    {
+      "id": "NM2-SOC-B-12",
+      "subject": "SOC",
+      "code": "S12",
+      "prompt": "¿Qué rasgo distingue al trabajo esclavizado de un empleo remunerado libre?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La coerción niega la libertad personal",
+        "La existencia de tareas agrícolas",
+        "El uso de herramientas de producción",
+        "La posibilidad de elaborar productos para vender"
+      ],
+      "answer": "La coerción niega la libertad personal",
+      "explanation": "La distinción central es la ausencia de libertad personal en el trabajo esclavizado.",
+      "previousAnswer": "La coerción niega la libertad personal de quien realiza el trabajo"
+    },
+    {
+      "id": "NM2-SOC-B-13",
+      "subject": "SOC",
+      "code": "S13",
+      "prompt": "¿Qué característica de la población muestra la tabla?",
+      "stimulus": "Participación de personas de 65 años o más\nAño 1: 13 % · Año 2: 18 %",
+      "type": "choice",
+      "options": [
+        "Aumentó la proporción de personas de 65 años o más",
+        "La mortalidad cayó necesariamente 5 puntos",
+        "La población total creció un 5 %",
+        "Disminuyó la proporción de personas mayores"
+      ],
+      "answer": "Aumentó la proporción de personas de 65 años o más",
+      "explanation": "El paso de 13 % a 18 % indica un aumento relativo de las edades mayores. No informa por sí solo el tamaño total."
+    },
+    {
+      "id": "NM2-SOC-B-14",
+      "subject": "SOC",
+      "code": "S14",
+      "prompt": "Al comparar Valparaíso, Santiago y Puerto Montt, ¿cuál está en la Región de Los Lagos?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Puerto Montt",
+        "Santiago",
+        "Valparaíso",
+        "Las tres ciudades"
+      ],
+      "answer": "Puerto Montt",
+      "explanation": "Puerto Montt se ubica en el sur, en la Región de Los Lagos. Santiago se encuentra en la Región Metropolitana y Valparaíso en la región homónima.",
+      "visual": {
+        "kind": "chile-map",
+        "title": "Localización de ciudades de Chile",
+        "cities": [
+          {
+            "label": "Valparaíso",
+            "region": "Región de Valparaíso",
+            "x": 136,
+            "y": 103
+          },
+          {
+            "label": "Santiago",
+            "region": "Región Metropolitana",
+            "x": 149,
+            "y": 119
+          },
+          {
+            "label": "Puerto Montt",
+            "region": "Región de Los Lagos",
+            "x": 132,
+            "y": 183
+          }
+        ]
+      }
+    },
+    {
+      "id": "NM2-SOC-B-15",
+      "subject": "SOC",
+      "code": "S15",
+      "prompt": "En una misma ciudad, zonas de menor ingreso se concentran lejos de parques y servicios. ¿Qué concepto resulta más pertinente?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Segregación socioespacial",
+        "Interconexión transnacional",
+        "Densidad demográfica nacional",
+        "Especialización productiva rural"
+      ],
+      "answer": "Segregación socioespacial",
+      "explanation": "Se trata de una separación territorial asociada a condiciones socioeconómicas y acceso desigual."
+    },
+    {
+      "id": "NM2-SOC-B-16",
+      "subject": "SOC",
+      "code": "S16",
+      "prompt": "Una faena genera empleo, pero su actividad también puede afectar el agua local. ¿Qué evaluación es más completa?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Medir empleo, calidad del agua y efectos sobre comunidades",
+        "Contar el empleo y descartar los otros efectos por definición",
+        "Evaluar solo cuánto se exporta",
+        "Medir exclusivamente el número de vehículos en la faena"
+      ],
+      "answer": "Medir empleo, calidad del agua y efectos sobre comunidades",
+      "explanation": "Un balance territorial examina efectos económicos y ambientales, y su distribución entre quienes viven en la zona."
+    },
+    {
+      "id": "NM2-SOC-B-17",
+      "subject": "SOC",
+      "code": "S02",
+      "prompt": "¿Qué conflicto muestra que la Guerra Fría podía incluir guerras regionales?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La guerra de Corea",
+        "La guerra franco-prusiana",
+        "Las guerras napoleónicas",
+        "La guerra de los Treinta Años"
+      ],
+      "answer": "La guerra de Corea",
+      "explanation": "Corea fue escenario de un conflicto armado con participación de fuerzas vinculadas a los bloques."
+    },
+    {
+      "id": "NM2-SOC-B-19",
+      "subject": "SOC",
+      "code": "S07",
+      "prompt": "¿Qué identifica a una empresa transnacional?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Coordina actividades productivas o comerciales en varios países",
+        "Desarrolla todas sus actividades en un municipio",
+        "Es necesariamente una administración del Estado",
+        "Opera solo mediante donaciones sin vender bienes"
+      ],
+      "answer": "Coordina actividades productivas o comerciales en varios países",
+      "explanation": "La actividad transnacional conecta economías y sus efectos dependen de las operaciones y de las relaciones con el territorio."
+    },
+    {
+      "id": "NM2-SOC-B-20",
+      "subject": "SOC",
+      "code": "S09",
+      "prompt": "¿Por qué una pandemia puede afectar de manera desigual a distintos sectores laborales?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Cambian la exposición y la posibilidad de trabajar a distancia",
+        "Todos los sectores dependen por igual del contacto personal",
+        "La densidad de población elimina las diferencias laborales",
+        "La posibilidad de aislarse es idéntica en cualquier trabajo"
+      ],
+      "answer": "Cambian la exposición y la posibilidad de trabajar a distancia",
+      "explanation": "La distribución de riesgos y recursos varía entre grupos sociales, sectores laborales y territorios."
+    },
+    {
+      "id": "NM2-SOC-B-21",
+      "subject": "SOC",
+      "code": "S12",
+      "prompt": "¿Qué forma de organización económica dio un papel central a la planificación estatal en la URSS?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La planificación central de gran parte de la producción",
+        "Competencia privada en todos los sectores",
+        "Intercambio exclusivamente entre empresas familiares",
+        "Ausencia total de decisiones sobre producción"
+      ],
+      "answer": "La planificación central de gran parte de la producción",
+      "explanation": "Los sistemas se distinguen por cómo organizan el trabajo, asignan recursos y definen la propiedad o el control de la producción."
+    },
+    {
+      "id": "NM2-SOC-B-22",
+      "subject": "SOC",
+      "code": "S13",
+      "prompt": "¿Qué efecto puede producir la llegada de personas en edad activa a una ciudad?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "Un cambio en la oferta laboral y en la demanda de servicios",
+        "Una reducción automática de toda demanda de vivienda",
+        "Un envejecimiento inevitable e inmediato",
+        "La desaparición de las actividades productivas de origen"
+      ],
+      "answer": "Un cambio en la oferta laboral y en la demanda de servicios",
+      "explanation": "La estructura de la población cambia con nacimientos, defunciones y migraciones. El crecimiento natural solo considera nacimientos y defunciones."
+    },
+    {
+      "id": "NM2-SOC-B-23",
+      "subject": "SOC",
+      "code": "S14",
+      "prompt": "¿Qué factor puede incentivar el desplazamiento desde localidades rurales hacia ciudades?",
+      "stimulus": "",
+      "type": "choice",
+      "options": [
+        "La concentración urbana de servicios y oportunidades laborales",
+        "La presencia en la ciudad de menor oferta de servicios por definición",
+        "La desaparición automática de todo intercambio rural",
+        "La ausencia absoluta de transporte entre asentamientos"
+      ],
+      "answer": "La concentración urbana de servicios y oportunidades laborales",
+      "explanation": "El éxodo rural se relaciona con la distribución de oportunidades. La urbanización se observa en la residencia efectiva de la población."
+    },
+    {
+      "id": "NM2-SOC-B-24",
+      "subject": "SOC",
+      "code": "S15",
+      "prompt": "Un esquema municipal muestra viviendas nuevas en la periferia, pocos buses y una planta de residuos junto a ellas. Explique dos impactos distintos en la calidad de vida.",
+      "stimulus": "",
+      "type": "open",
+      "model": "La baja oferta de transporte puede aumentar tiempos de traslado. Una instalación de residuos mal gestionada puede introducir ruido, olores o contaminación. Habría que verificar las condiciones con datos.",
+      "rubric": [
+        "Identifica un impacto de movilidad y otro ambiental.",
+        "Relaciona cada impacto con un elemento del esquema."
+      ]
+    },
+    {
+      "id": "NM2-SOC-B-25",
+      "subject": "SOC",
+      "code": "S07",
+      "prompt": "Una planta de propiedad extranjera contrata trabajadores locales, compra pocos insumos en la zona y exporta su producción. Identifique una oportunidad y una limitación para la economía local.",
+      "stimulus": "",
+      "type": "open",
+      "model": "La contratación aumenta oportunidades de empleo. Las compras locales escasas limitan el efecto sobre los proveedores de la zona.",
+      "rubric": [
+        "Menciona una oportunidad y una limitación distintas.",
+        "Usa los datos del caso en ambos razonamientos."
+      ]
+    },
+    {
+      "id": "NM2-ING-A-02",
+      "subject": "ING",
+      "code": "I03",
+      "prompt": "What is the main purpose of the notice?",
+      "stimulus": "Workshop notice. Before using the label printer, check that the roll is dry and that the cover is closed. The printer has already been tested today. If an error appears, first save your work, then tell the supervisor. Do not open the cover while the printer is running.",
+      "type": "choice",
+      "options": [
+        "To guide safe use of the label printer",
+        "To compare two printer models",
+        "To explain why a printer was replaced",
+        "To record how many labels were printed"
+      ],
+      "answer": "To guide safe use of the label printer",
+      "explanation": "The notice gives steps and safety instructions."
+    },
+    {
+      "id": "NM2-ING-A-03",
+      "subject": "ING",
+      "code": "I04",
+      "prompt": "What does “already” show in “has already been tested”?",
+      "stimulus": "Workshop notice. Before using the label printer, check that the roll is dry and that the cover is closed. The printer has already been tested today. If an error appears, first save your work, then tell the supervisor. Do not open the cover while the printer is running.",
+      "type": "choice",
+      "options": [
+        "The test happened before this notice is read",
+        "The test must be repeated after every label",
+        "The test will begin at the end of the day",
+        "The test is still waiting for approval"
+      ],
+      "answer": "The test happened before this notice is read",
+      "explanation": "Here “already” signals a prior completed action. The present perfect and passive focus on the printer’s status."
+    },
+    {
+      "id": "NM2-ING-A-04",
+      "subject": "ING",
+      "code": "I05",
+      "prompt": "What must you do before telling the supervisor about an error?",
+      "stimulus": "Workshop notice. Before using the label printer, check that the roll is dry and that the cover is closed. The printer has already been tested today. If an error appears, first save your work, then tell the supervisor. Do not open the cover while the printer is running.",
+      "type": "choice",
+      "options": [
+        "Save your work",
+        "Open the cover",
+        "Close the workshop",
+        "Remove the roll"
+      ],
+      "answer": "Save your work",
+      "explanation": "“First” and “then” establish which action comes before the other."
+    },
+    {
+      "id": "NM2-ING-A-05",
+      "subject": "ING",
+      "code": "I06",
+      "prompt": "Which extra warning best fits the notice?",
+      "stimulus": "Workshop notice. Before using the label printer, check that the roll is dry and that the cover is closed. The printer has already been tested today. If an error appears, first save your work, then tell the supervisor. Do not open the cover while the printer is running.",
+      "type": "choice",
+      "options": [
+        "Wait for the printer to stop before checking the inside",
+        "Report an error only after opening the cover",
+        "Remove the roll while the labels are moving",
+        "Continue printing immediately after an error"
+      ],
+      "answer": "Wait for the printer to stop before checking the inside",
+      "explanation": "Waiting is consistent with the instruction to keep the cover closed during operation."
+    },
+    {
+      "id": "NM2-ING-A-06",
+      "subject": "ING",
+      "code": "I01",
+      "prompt": "When did Víctor join the group?",
+      "stimulus": "Last month, Víctor joined a Saturday repair group. At first he only watched the volunteers. When a visitor brought in a lamp, a volunteer showed him how to record its condition before taking it apart. Víctor now helps newcomers, although he still asks for advice when he is unsure.",
+      "type": "choice",
+      "options": [
+        "Last month",
+        "Last Saturday only",
+        "This morning",
+        "Two years ago"
+      ],
+      "answer": "Last month",
+      "explanation": "The first sentence sets the time."
+    },
+    {
+      "id": "NM2-ING-A-08",
+      "subject": "ING",
+      "code": "I04",
+      "prompt": "What does “although” signal in the last sentence?",
+      "stimulus": "Last month, Víctor joined a Saturday repair group. At first he only watched the volunteers. When a visitor brought in a lamp, a volunteer showed him how to record its condition before taking it apart. Víctor now helps newcomers, although he still asks for advice when he is unsure.",
+      "type": "choice",
+      "options": [
+        "A contrast between his two roles",
+        "The exact time when a lamp first came in",
+        "A second reason the group was formed",
+        "An instruction to stop taking advice"
+      ],
+      "answer": "A contrast between his two roles",
+      "explanation": "The two ideas coexist despite an apparent contrast.",
+      "previousAnswer": "A contrast between his new role and his continued need for help"
+    },
+    {
+      "id": "NM2-ING-A-09",
+      "subject": "ING",
+      "code": "I05",
+      "prompt": "Why did Víctor initially need the volunteer?",
+      "stimulus": "Last month, Víctor joined a Saturday repair group. At first he only watched the volunteers. When a visitor brought in a lamp, a volunteer showed him how to record its condition before taking it apart. Víctor now helps newcomers, although he still asks for advice when he is unsure.",
+      "type": "choice",
+      "options": [
+        "He was learning the repair group’s procedure",
+        "He was asked to collect membership fees",
+        "He was training the supervisor",
+        "He already had to close the workshop"
+      ],
+      "answer": "He was learning the repair group’s procedure",
+      "explanation": "The passage says he moved from watching to learning how to record an object."
+    },
+    {
+      "id": "NM2-ING-A-10",
+      "subject": "ING",
+      "code": "I06",
+      "prompt": "Which detail could someone add to record the lamp’s initial condition?",
+      "stimulus": "Last month, Víctor joined a Saturday repair group. At first he only watched the volunteers. When a visitor brought in a lamp, a volunteer showed him how to record its condition before taking it apart. Víctor now helps newcomers, although he still asks for advice when he is unsure.",
+      "type": "choice",
+      "options": [
+        "Whether the switch moved before any work began",
+        "How many more volunteers might join next year",
+        "Which sessions the group could cancel",
+        "What the workshop may cost in a different city"
+      ],
+      "answer": "Whether the switch moved before any work began",
+      "explanation": "The switch condition describes the specific object before work."
+    },
+    {
+      "id": "NM2-ING-A-11",
+      "subject": "ING",
+      "code": "I01",
+      "prompt": "Where are the electrical outlets?",
+      "stimulus": "A shared study room is next to the bus station. It is quieter in the morning, but the electric outlets are only beside the back wall. The wireless network is useful for reading or sending messages. If you need to upload a large file, the library across the street might be a better choice.",
+      "type": "choice",
+      "options": [
+        "Beside the back wall",
+        "Under the front desk",
+        "Across the street in the library only",
+        "In the middle of every table"
+      ],
+      "answer": "Beside the back wall",
+      "explanation": "The back wall is the only location given for outlets in the study room."
+    },
+    {
+      "id": "NM2-ING-A-12",
+      "subject": "ING",
+      "code": "I02",
+      "prompt": "What is the text mainly about?",
+      "stimulus": "A shared study room is next to the bus station. It is quieter in the morning, but the electric outlets are only beside the back wall. The wireless network is useful for reading or sending messages. If you need to upload a large file, the library across the street might be a better choice.",
+      "type": "choice",
+      "options": [
+        "The features and practical limits of a study room",
+        "Ways to build a new bus station",
+        "The history of a library building",
+        "Why every study room should close in the afternoon"
+      ],
+      "answer": "The features and practical limits of a study room",
+      "explanation": "The passage describes quiet hours, outlets, network use and an alternative location."
+    },
+    {
+      "id": "NM2-ING-A-13",
+      "subject": "ING",
+      "code": "I04",
+      "prompt": "What does “might” suggest about the library?",
+      "stimulus": "A shared study room is next to the bus station. It is quieter in the morning, but the electric outlets are only beside the back wall. The wireless network is useful for reading or sending messages. If you need to upload a large file, the library across the street might be a better choice.",
+      "type": "choice",
+      "options": [
+        "It is a possible alternative",
+        "It is closed for certain",
+        "It must be used by all visitors",
+        "It is the only place with any electricity"
+      ],
+      "answer": "It is a possible alternative",
+      "explanation": "The modal expresses possibility rather than certainty or obligation."
+    },
+    {
+      "id": "NM2-ING-A-14",
+      "subject": "ING",
+      "code": "I05",
+      "prompt": "Which option fits someone who needs quiet and an outlet in this room?",
+      "stimulus": "A shared study room is next to the bus station. It is quieter in the morning, but the electric outlets are only beside the back wall. The wireless network is useful for reading or sending messages. If you need to upload a large file, the library across the street might be a better choice.",
+      "type": "choice",
+      "options": [
+        "Go in the morning and sit by the back wall",
+        "Go late and sit by the door",
+        "Use the library Wi-Fi while staying at the station",
+        "Choose any seat because outlets are everywhere"
+      ],
+      "answer": "Go in the morning and sit by the back wall",
+      "explanation": "The advice combines two separate details from the description."
+    },
+    {
+      "id": "NM2-ING-A-15",
+      "subject": "ING",
+      "code": "I06",
+      "prompt": "Which added information would help someone plan a large file upload?",
+      "stimulus": "A shared study room is next to the bus station. It is quieter in the morning, but the electric outlets are only beside the back wall. The wireless network is useful for reading or sending messages. If you need to upload a large file, the library across the street might be a better choice.",
+      "type": "choice",
+      "options": [
+        "Library hours and upload speed",
+        "The number of bus drivers in the city",
+        "The brand of the room’s chairs",
+        "The color used on the station map"
+      ],
+      "answer": "Library hours and upload speed",
+      "explanation": "Speed and access times are directly relevant to the proposed alternative.",
+      "previousAnswer": "The upload speed and available hours at the library"
+    },
+    {
+      "id": "NM2-ING-A-16",
+      "subject": "ING",
+      "code": "I01",
+      "prompt": "Where should the cart be returned?",
+      "stimulus": "To borrow a folding cart, show your reservation at the entrance. Leave your personal bags under the counter. There is a weight limit on the handle; respect this limit so that the wheels and frame are not damaged. After use, wipe the handle and take the cart back to the same entrance.",
+      "type": "choice",
+      "options": [
+        "To the same entrance",
+        "Across the loading area",
+        "Behind the last storage shelf",
+        "By the exit at the far end"
+      ],
+      "answer": "To the same entrance",
+      "explanation": "The final sentence states the return point."
+    },
+    {
+      "id": "NM2-ING-A-17",
+      "subject": "ING",
+      "code": "I03",
+      "prompt": "Why was this text written?",
+      "stimulus": "To borrow a folding cart, show your reservation at the entrance. Leave your personal bags under the counter. There is a weight limit on the handle; respect this limit so that the wheels and frame are not damaged. After use, wipe the handle and take the cart back to the same entrance.",
+      "type": "choice",
+      "options": [
+        "To explain a cart borrowing procedure",
+        "To explain how carts are manufactured",
+        "To describe a disagreement about a broken cart",
+        "To advertise a new model of cart"
+      ],
+      "answer": "To explain a cart borrowing procedure",
+      "explanation": "The text gives steps covering checkout, handling and return."
+    },
+    {
+      "id": "NM2-ING-A-18",
+      "subject": "ING",
+      "code": "I04",
+      "prompt": "What does “so that” introduce?",
+      "stimulus": "To borrow a folding cart, show your reservation at the entrance. Leave your personal bags under the counter. There is a weight limit on the handle; respect this limit so that the wheels and frame are not damaged. After use, wipe the handle and take the cart back to the same entrance.",
+      "type": "choice",
+      "options": [
+        "The reason for respecting the weight limit",
+        "The name of the cart owner",
+        "The time at which the building opens",
+        "The price of replacing a handle"
+      ],
+      "answer": "The reason for respecting the weight limit",
+      "explanation": "It introduces the result being prevented: damage to wheels and frame."
+    },
+    {
+      "id": "NM2-ING-A-19",
+      "subject": "ING",
+      "code": "I05",
+      "prompt": "A user has a reservation and has just arrived. What does the instruction tell them to do first?",
+      "stimulus": "To borrow a folding cart, show your reservation at the entrance. Leave your personal bags under the counter. There is a weight limit on the handle; respect this limit so that the wheels and frame are not damaged. After use, wipe the handle and take the cart back to the same entrance.",
+      "type": "choice",
+      "options": [
+        "Show the reservation at the entrance",
+        "Wipe the handle before collecting a cart",
+        "Read a notice at the far exit",
+        "Take a cart before showing any documents"
+      ],
+      "answer": "Show the reservation at the entrance",
+      "explanation": "Showing the reservation is the first step given to borrow it."
+    },
+    {
+      "id": "NM2-ING-A-20",
+      "subject": "ING",
+      "code": "I06",
+      "prompt": "Which extra instruction would make the safety limit easier to follow?",
+      "stimulus": "To borrow a folding cart, show your reservation at the entrance. Leave your personal bags under the counter. There is a weight limit on the handle; respect this limit so that the wheels and frame are not damaged. After use, wipe the handle and take the cart back to the same entrance.",
+      "type": "choice",
+      "options": [
+        "State the maximum weight clearly on each cart",
+        "Post the staff member’s name outside the building",
+        "Give the counter a new color",
+        "Explain what time the bus runs"
+      ],
+      "answer": "State the maximum weight clearly on each cart",
+      "explanation": "A visible numerical limit lets users compare their load against it."
+    },
+    {
+      "id": "NM2-ING-A-21",
+      "subject": "ING",
+      "code": "I01",
+      "prompt": "Why could Ana not attend in the evening?",
+      "stimulus": "When Ana moved to a coastal town, she could not attend the evening language group because her shift ended late. She asked whether the group would also meet on Sunday. The coordinator added a trial session and asked participants to tell her how they had heard about it.",
+      "type": "choice",
+      "options": [
+        "Her shift ended late",
+        "The group had moved to another country",
+        "The coordinator cancelled the course",
+        "She had already completed the course"
+      ],
+      "answer": "Her shift ended late",
+      "explanation": "The passage links her absence to her working hours."
+    },
+    {
+      "id": "NM2-ING-A-23",
+      "subject": "ING",
+      "code": "I04",
+      "prompt": "What does “trial session” mean here?",
+      "stimulus": "When Ana moved to a coastal town, she could not attend the evening language group because her shift ended late. She asked whether the group would also meet on Sunday. The coordinator added a trial session and asked participants to tell her how they had heard about it.",
+      "type": "choice",
+      "options": [
+        "A meeting offered to see how well it works",
+        "A meeting to decide a legal dispute",
+        "A permanent weekly appointment already confirmed",
+        "An exam that every learner has passed"
+      ],
+      "answer": "A meeting offered to see how well it works",
+      "explanation": "“Trial” means experimental or provisional in this context."
+    },
+    {
+      "id": "NM2-ING-A-24",
+      "subject": "ING",
+      "code": "I05",
+      "prompt": "What could the coordinator learn from asking where people heard about the session?",
+      "stimulus": "When Ana moved to a coastal town, she could not attend the evening language group because her shift ended late. She asked whether the group would also meet on Sunday. The coordinator added a trial session and asked participants to tell her how they had heard about it.",
+      "type": "choice",
+      "options": [
+        "Which communication channels reached participants",
+        "Who had the longest work shift",
+        "Whether Sunday is a public holiday",
+        "How old everyone was when they moved"
+      ],
+      "answer": "Which communication channels reached participants",
+      "explanation": "The answers indicate which channels helped people learn about the session."
+    },
+    {
+      "id": "NM2-ING-A-25",
+      "subject": "ING",
+      "code": "I06",
+      "prompt": "Propose one brief survey question that could help the coordinator evaluate the new time.",
+      "stimulus": "When Ana moved to a coastal town, she could not attend the evening language group because her shift ended late. She asked whether the group would also meet on Sunday. The coordinator added a trial session and asked participants to tell her how they had heard about it.",
+      "type": "open",
+      "model": "Example: “Does the Sunday meeting time make it easier for you to attend?” This focuses on whether the new schedule improves access.",
+      "rubric": [
+        "Writes an understandable question in English.",
+        "Asks for information directly relevant to the change in schedule."
+      ]
+    },
+    {
+      "id": "NM2-ING-B-01",
+      "subject": "ING",
+      "code": "I01",
+      "prompt": "Who should replace a damaged label?",
+      "stimulus": "Packing station. Keep the scanner on its stand while you are preparing the table. When the parcel is ready, scan the code and wait for the green light. A damaged label should be replaced by the supervisor. You must not send a parcel if the scanner still shows an error.",
+      "type": "choice",
+      "options": [
+        "The supervisor",
+        "The delivery driver",
+        "The customer",
+        "The person collecting bags"
+      ],
+      "answer": "The supervisor",
+      "explanation": "The passive construction states who performs the action after “by”."
+    },
+    {
+      "id": "NM2-ING-B-02",
+      "subject": "ING",
+      "code": "I03",
+      "prompt": "What is the purpose of the notice?",
+      "stimulus": "Packing station. Keep the scanner on its stand while you are preparing the table. When the parcel is ready, scan the code and wait for the green light. A damaged label should be replaced by the supervisor. You must not send a parcel if the scanner still shows an error.",
+      "type": "choice",
+      "options": [
+        "To explain how to scan and check parcels",
+        "To explain differences between delivery companies",
+        "To promise delivery within a particular number of hours",
+        "To list all the items that can be packed"
+      ],
+      "answer": "To explain how to scan and check parcels",
+      "explanation": "The instructions describe scanning, errors and what to do before sending.",
+      "previousAnswer": "To guide parcel identification and avoid sending a parcel with an error"
+    },
+    {
+      "id": "NM2-ING-B-03",
+      "subject": "ING",
+      "code": "I04",
+      "prompt": "What does “must not” communicate?",
+      "stimulus": "Packing station. Keep the scanner on its stand while you are preparing the table. When the parcel is ready, scan the code and wait for the green light. A damaged label should be replaced by the supervisor. You must not send a parcel if the scanner still shows an error.",
+      "type": "choice",
+      "options": [
+        "A prohibition",
+        "Permission",
+        "A possibility",
+        "A polite suggestion"
+      ],
+      "answer": "A prohibition",
+      "explanation": "The modal with not makes the instruction a prohibition."
+    },
+    {
+      "id": "NM2-ING-B-04",
+      "subject": "ING",
+      "code": "I05",
+      "prompt": "What do you wait for after scanning?",
+      "stimulus": "Packing station. Keep the scanner on its stand while you are preparing the table. When the parcel is ready, scan the code and wait for the green light. A damaged label should be replaced by the supervisor. You must not send a parcel if the scanner still shows an error.",
+      "type": "choice",
+      "options": [
+        "A green light",
+        "A damaged label",
+        "The end of the shift",
+        "A response from the customer"
+      ],
+      "answer": "A green light",
+      "explanation": "The notice explicitly sets the green light after the scan."
+    },
+    {
+      "id": "NM2-ING-B-05",
+      "subject": "ING",
+      "code": "I06",
+      "prompt": "Which additional detail would be most useful with this notice?",
+      "stimulus": "Packing station. Keep the scanner on its stand while you are preparing the table. When the parcel is ready, scan the code and wait for the green light. A damaged label should be replaced by the supervisor. You must not send a parcel if the scanner still shows an error.",
+      "type": "choice",
+      "options": [
+        "Where to leave a parcel that cannot yet be sent",
+        "How old the building is",
+        "What time the driver started work last month",
+        "How much a scanner costs abroad"
+      ],
+      "answer": "Where to leave a parcel that cannot yet be sent",
+      "explanation": "A holding location would complete the error handling instructions."
+    },
+    {
+      "id": "NM2-ING-B-06",
+      "subject": "ING",
+      "code": "I01",
+      "prompt": "What blocked the main route?",
+      "stimulus": "Elena took an early bus to her first morning class, yet it arrived late after roadworks blocked the main route. She spoke with the tutor and found that learners could use the recorded introduction before their next lesson. The following week she left earlier because the road was still being repaired.",
+      "type": "choice",
+      "options": [
+        "Roadworks",
+        "A broken classroom door",
+        "An earlier language lesson",
+        "A strike at the bus depot"
+      ],
+      "answer": "Roadworks",
+      "explanation": "The first sentence identifies the cause of the delay."
+    },
+    {
+      "id": "NM2-ING-B-07",
+      "subject": "ING",
+      "code": "I02",
+      "prompt": "Which sentence best summarises the passage?",
+      "stimulus": "Elena took an early bus to her first morning class, yet it arrived late after roadworks blocked the main route. She spoke with the tutor and found that learners could use the recorded introduction before their next lesson. The following week she left earlier because the road was still being repaired.",
+      "type": "choice",
+      "options": [
+        "A learner responds to a travel delay and adapts her routine",
+        "A tutor moves all lessons to a different town",
+        "A learner takes a bus to avoid starting a class",
+        "A company refuses to repair a road"
+      ],
+      "answer": "A learner responds to a travel delay and adapts her routine",
+      "explanation": "The story explains the delay, a way to catch up and a change to Elena’s routine."
+    },
+    {
+      "id": "NM2-ING-B-08",
+      "subject": "ING",
+      "code": "I04",
+      "prompt": "In “yet it arrived late”, what does “yet” show?",
+      "stimulus": "Elena took an early bus to her first morning class, yet it arrived late after roadworks blocked the main route. She spoke with the tutor and found that learners could use the recorded introduction before their next lesson. The following week she left earlier because the road was still being repaired.",
+      "type": "choice",
+      "options": [
+        "An unexpected contrast",
+        "The time at which the bus arrived",
+        "A reason to change the tutor",
+        "An example of a recorded lesson"
+      ],
+      "answer": "An unexpected contrast",
+      "explanation": "The conjunction presents a result that contrasts with the previous fact.",
+      "previousAnswer": "A contrast with the expectation created by taking an early bus"
+    },
+    {
+      "id": "NM2-ING-B-09",
+      "subject": "ING",
+      "code": "I05",
+      "prompt": "Why did Elena leave earlier the next week?",
+      "stimulus": "Elena took an early bus to her first morning class, yet it arrived late after roadworks blocked the main route. She spoke with the tutor and found that learners could use the recorded introduction before their next lesson. The following week she left earlier because the road was still being repaired.",
+      "type": "choice",
+      "options": [
+        "She expected the roadworks could cause another delay",
+        "She could not use the recording again",
+        "Her tutor had moved out of the town",
+        "The bus had stopped running entirely"
+      ],
+      "answer": "She expected the roadworks could cause another delay",
+      "explanation": "The final sentence links her decision to the continuing repair."
+    },
+    {
+      "id": "NM2-ING-B-10",
+      "subject": "ING",
+      "code": "I06",
+      "prompt": "Which extra detail would best help another learner avoid the delay?",
+      "stimulus": "Elena took an early bus to her first morning class, yet it arrived late after roadworks blocked the main route. She spoke with the tutor and found that learners could use the recorded introduction before their next lesson. The following week she left earlier because the road was still being repaired.",
+      "type": "choice",
+      "options": [
+        "A bus route that bypasses the work site",
+        "The length of the recorded introduction",
+        "A list of the tutor’s qualifications",
+        "The bus ticket design"
+      ],
+      "answer": "A bus route that bypasses the work site",
+      "explanation": "An alternative route addresses the stated transport issue."
+    },
+    {
+      "id": "NM2-ING-B-12",
+      "subject": "ING",
+      "code": "I02",
+      "prompt": "What information is the text mainly giving?",
+      "stimulus": "The community workshop has two rooms. The smaller one is used for meetings and is open while the main room is being cleaned. The entrance is across from the market. The building is easy to reach by bus; however, visitors who drive should check where parking is allowed.",
+      "type": "choice",
+      "options": [
+        "Workshop rooms and access",
+        "An argument for changing the parking law",
+        "Instructions to repair a bus",
+        "The daily timetable for a market"
+      ],
+      "answer": "Workshop rooms and access",
+      "explanation": "It describes both the rooms and ways to reach the building.",
+      "previousAnswer": "The layout and access arrangements for a workshop"
+    },
+    {
+      "id": "NM2-ING-B-13",
+      "subject": "ING",
+      "code": "I04",
+      "prompt": "In “the main room is being cleaned”, what does the verb form show?",
+      "stimulus": "The community workshop has two rooms. The smaller one is used for meetings and is open while the main room is being cleaned. The entrance is across from the market. The building is easy to reach by bus; however, visitors who drive should check where parking is allowed.",
+      "type": "choice",
+      "options": [
+        "Cleaning is in progress and the focus is on the room",
+        "Cleaning finished several years ago",
+        "The main room is cleaning the smaller one",
+        "The building will be closed permanently"
+      ],
+      "answer": "Cleaning is in progress and the focus is on the room",
+      "explanation": "The passive progressive describes an ongoing action on the room."
+    },
+    {
+      "id": "NM2-ING-B-14",
+      "subject": "ING",
+      "code": "I05",
+      "prompt": "What should someone driving to the workshop check?",
+      "stimulus": "The community workshop has two rooms. The smaller one is used for meetings and is open while the main room is being cleaned. The entrance is across from the market. The building is easy to reach by bus; however, visitors who drive should check where parking is allowed.",
+      "type": "choice",
+      "options": [
+        "Where parking is permitted",
+        "Whether the market sells bus tickets",
+        "How the main room was built",
+        "Who is cleaning the room"
+      ],
+      "answer": "Where parking is permitted",
+      "explanation": "The last clause is specific to drivers."
+    },
+    {
+      "id": "NM2-ING-B-15",
+      "subject": "ING",
+      "code": "I06",
+      "prompt": "Which addition would make the access information more useful for bus users?",
+      "stimulus": "The community workshop has two rooms. The smaller one is used for meetings and is open while the main room is being cleaned. The entrance is across from the market. The building is easy to reach by bus; however, visitors who drive should check where parking is allowed.",
+      "type": "choice",
+      "options": [
+        "The closest stop and its walking distance to the entrance",
+        "The engine size of the cleaning machine",
+        "The type of paint on the two rooms",
+        "The opening date of a distant market"
+      ],
+      "answer": "The closest stop and its walking distance to the entrance",
+      "explanation": "The bus stop and distance complement the travel information."
+    },
+    {
+      "id": "NM2-ING-B-16",
+      "subject": "ING",
+      "code": "I01",
+      "prompt": "Where does the notice say to put an empty checked box?",
+      "stimulus": "Keep reusable storage boxes clean and dry. First check whether the lid fits. Then put the empty box on the lower shelf, next to the other boxes of the same size. Do not put it under the washing area, because water sometimes drips there.",
+      "type": "choice",
+      "options": [
+        "On the lower shelf by size",
+        "On top of the washing area",
+        "In the middle of the walkway",
+        "Across from the entrance"
+      ],
+      "answer": "On the lower shelf by size",
+      "explanation": "The sentence beginning “Then” identifies the exact place.",
+      "previousAnswer": "On the lower shelf with boxes of the same size"
+    },
+    {
+      "id": "NM2-ING-B-17",
+      "subject": "ING",
+      "code": "I03",
+      "prompt": "What is the most likely purpose of the text?",
+      "stimulus": "Keep reusable storage boxes clean and dry. First check whether the lid fits. Then put the empty box on the lower shelf, next to the other boxes of the same size. Do not put it under the washing area, because water sometimes drips there.",
+      "type": "choice",
+      "options": [
+        "To give a procedure for storing boxes",
+        "To persuade people to buy bigger boxes",
+        "To analyse how water flows through a building",
+        "To tell the story of a missing container"
+      ],
+      "answer": "To give a procedure for storing boxes",
+      "explanation": "Imperatives give practical storage directions."
+    },
+    {
+      "id": "NM2-ING-B-19",
+      "subject": "ING",
+      "code": "I05",
+      "prompt": "What needs to be checked before shelving a box?",
+      "stimulus": "Keep reusable storage boxes clean and dry. First check whether the lid fits. Then put the empty box on the lower shelf, next to the other boxes of the same size. Do not put it under the washing area, because water sometimes drips there.",
+      "type": "choice",
+      "options": [
+        "Whether the lid fits",
+        "Whether the shelf has a lock",
+        "Whether the washing area is being used",
+        "Whether the box belongs to a visitor"
+      ],
+      "answer": "Whether the lid fits",
+      "explanation": "The word “First” sets the lid check before the shelving instruction."
+    },
+    {
+      "id": "NM2-ING-B-20",
+      "subject": "ING",
+      "code": "I06",
+      "prompt": "Which sign could best complement this procedure?",
+      "stimulus": "Keep reusable storage boxes clean and dry. First check whether the lid fits. Then put the empty box on the lower shelf, next to the other boxes of the same size. Do not put it under the washing area, because water sometimes drips there.",
+      "type": "choice",
+      "options": [
+        "Shelf labels by box size",
+        "A chart of staff birthdays",
+        "A picture of the entrance at night",
+        "An exchange rate chart"
+      ],
+      "answer": "Shelf labels by box size",
+      "explanation": "A size label helps people place boxes with the same group as instructed.",
+      "previousAnswer": "A size label on each section of the shelf"
+    },
+    {
+      "id": "NM2-ING-B-21",
+      "subject": "ING",
+      "code": "I01",
+      "prompt": "What did the team record for each order?",
+      "stimulus": "A local bakery began delivering bread with cargo bicycles. The first month was busy, but some orders were too heavy for one bicycle. Rather than cancel the service, the team listed the weight of each order and assigned the heavier ones to two riders. The change has reduced delays so far.",
+      "type": "choice",
+      "options": [
+        "Its weight",
+        "Its color",
+        "The name of the baker’s school",
+        "The bicycle’s brand"
+      ],
+      "answer": "Its weight",
+      "explanation": "The passage says the team listed the weight of each order."
+    },
+    {
+      "id": "NM2-ING-B-22",
+      "subject": "ING",
+      "code": "I02",
+      "prompt": "What is the main idea?",
+      "stimulus": "A local bakery began delivering bread with cargo bicycles. The first month was busy, but some orders were too heavy for one bicycle. Rather than cancel the service, the team listed the weight of each order and assigned the heavier ones to two riders. The change has reduced delays so far.",
+      "type": "choice",
+      "options": [
+        "A delivery team adapts to a weight problem and improves the service",
+        "A bakery stops selling bread in its neighbourhood",
+        "A transport company refuses to change its equipment",
+        "Bicycle deliveries become impossible for all small orders"
+      ],
+      "answer": "A delivery team adapts to a weight problem and improves the service",
+      "explanation": "The weight-based change was used to address delays without cancelling the service."
+    },
+    {
+      "id": "NM2-ING-B-23",
+      "subject": "ING",
+      "code": "I04",
+      "prompt": "What does “so far” indicate?",
+      "stimulus": "A local bakery began delivering bread with cargo bicycles. The first month was busy, but some orders were too heavy for one bicycle. Rather than cancel the service, the team listed the weight of each order and assigned the heavier ones to two riders. The change has reduced delays so far.",
+      "type": "choice",
+      "options": [
+        "Up to the present point in time",
+        "Only at a distant place",
+        "At all times in the past and future",
+        "Only after the trial will end"
+      ],
+      "answer": "Up to the present point in time",
+      "explanation": "It sets a time boundary for the observation."
+    },
+    {
+      "id": "NM2-ING-B-24",
+      "subject": "ING",
+      "code": "I05",
+      "prompt": "Why does the team use two riders for heavier orders?",
+      "stimulus": "A local bakery began delivering bread with cargo bicycles. The first month was busy, but some orders were too heavy for one bicycle. Rather than cancel the service, the team listed the weight of each order and assigned the heavier ones to two riders. The change has reduced delays so far.",
+      "type": "choice",
+      "options": [
+        "To distribute a load that may be too heavy for one bicycle",
+        "To save time checking the ingredients",
+        "To stop recording order weights",
+        "To ensure that every order is handled in the same way"
+      ],
+      "answer": "To distribute a load that may be too heavy for one bicycle",
+      "explanation": "Using two riders responds to the load capacity problem."
+    },
+    {
+      "id": "NM2-ING-B-25",
+      "subject": "ING",
+      "code": "I06",
+      "prompt": "Write one short question in English that would help evaluate whether the new system reduced delays.",
+      "stimulus": "A local bakery began delivering bread with cargo bicycles. The first month was busy, but some orders were too heavy for one bicycle. Rather than cancel the service, the team listed the weight of each order and assigned the heavier ones to two riders. The change has reduced delays so far.",
+      "type": "open",
+      "model": "Example: “How many deliveries arrived late before and after the change?” The comparison directly checks whether delays fell.",
+      "rubric": [
+        "Writes an understandable question in English.",
+        "Asks for evidence that can be used to compare delays."
+      ]
+    },
+    {
+      "id": "NM2-ING-REF-MOR-01",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "prefijo",
+      "prompt": "What does “unclear” mean in this sentence?",
+      "stimulus": "The instructions were unclear, so Marta asked for an example before using the website.",
+      "type": "choice",
+      "options": [
+        "Not easy to understand",
+        "Easy to remember",
+        "Important to follow",
+        "Already explained"
+      ],
+      "answer": "Not easy to understand",
+      "explanation": "The prefix un- makes clear negative. Marta asks for an example because the instructions are hard to understand."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-02",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "prefijo",
+      "prompt": "What does “recalculate” ask the cashier to do?",
+      "stimulus": "After checking the total, the cashier had to recalculate it because one item was listed twice.",
+      "type": "choice",
+      "options": [
+        "Calculate the total again",
+        "Round the price",
+        "Print a receipt",
+        "Copy the previous total without checking"
+      ],
+      "answer": "Calculate the total again",
+      "explanation": "The prefix re- here means again. The second calculation uses the corrected list."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-03",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "prefijo",
+      "prompt": "What happened when Pablo “misread” the schedule?",
+      "stimulus": "Pablo misread the schedule and arrived an hour before his appointment.",
+      "type": "choice",
+      "options": [
+        "He read it incorrectly",
+        "He read it very late",
+        "He made a new schedule",
+        "He refused to read it"
+      ],
+      "answer": "He read it incorrectly",
+      "explanation": "The prefix mis- indicates an error. Pablo saw the schedule but got the time wrong."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-04",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "prefijo",
+      "prompt": "In this notice, what does “pre-” tell you about registration?",
+      "stimulus": "The organisers asked people to preregister on Monday, two days before the workshop began.",
+      "type": "choice",
+      "options": [
+        "It happens before the event",
+        "It happens during the event",
+        "It takes place after the event",
+        "It repeats a step completed at the event"
+      ],
+      "answer": "It happens before the event",
+      "explanation": "Pre- means before. The Monday registration precedes the workshop."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-05",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "prefijo",
+      "prompt": "What should you do when told to “disconnect” the lamp?",
+      "stimulus": "Before cleaning the desk lamp, disconnect it from the power outlet.",
+      "type": "choice",
+      "options": [
+        "Unplug the lamp",
+        "Switch it on",
+        "Move the lamp to a new desk",
+        "Return the lamp to the shop"
+      ],
+      "answer": "Unplug the lamp",
+      "explanation": "Here dis- reverses the connection. The instruction calls for unplugging the lamp."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-06",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "prefijo",
+      "prompt": "What does “overload” mean here?",
+      "stimulus": "The instructions warn that a heavy load can overload the cart and damage its wheels.",
+      "type": "choice",
+      "options": [
+        "Put too much weight on it",
+        "Load it a second time",
+        "Replace the empty cart",
+        "Put the weight under it"
+      ],
+      "answer": "Put too much weight on it",
+      "explanation": "Over- expresses excess. An overloaded cart carries more weight than allowed."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-07",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "sufijo",
+      "prompt": "What does “-less” indicate in “cordless”?",
+      "stimulus": "A cordless drill can be moved around the workshop without dragging a power cable.",
+      "type": "choice",
+      "options": [
+        "It has no cord",
+        "It uses extra power",
+        "It has a longer cord",
+        "It needs a special cord"
+      ],
+      "answer": "It has no cord",
+      "explanation": "The suffix -less means without. A cordless drill does not require a cable during use."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-08",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "sufijo",
+      "prompt": "What does the label “refillable” mean?",
+      "stimulus": "These refillable bottles can be used again after they are cleaned.",
+      "type": "choice",
+      "options": [
+        "Able to be filled again",
+        "Able to break by itself",
+        "Already full when sold",
+        "Made to be used for one trip"
+      ],
+      "answer": "Able to be filled again",
+      "explanation": "The suffix -able indicates that something can be done. A refillable bottle can be filled again."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-09",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "sufijo",
+      "prompt": "What does “improvement” name here?",
+      "stimulus": "The improvement in delivery times was visible after the team changed its routes.",
+      "type": "choice",
+      "options": [
+        "A change for the better",
+        "A new set of routes",
+        "A delayed delivery",
+        "A measurement with no change"
+      ],
+      "answer": "A change for the better",
+      "explanation": "The suffix -ment forms a noun. Improvement names the change to a better result."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-10",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "sufijo",
+      "prompt": "Who is the “trainer” in this sentence?",
+      "stimulus": "The trainer showed each new volunteer how to complete the safety checklist.",
+      "type": "choice",
+      "options": [
+        "The person who teaches the volunteers",
+        "The person who signs for parcels",
+        "The worker who checks the building’s door",
+        "The volunteer who receives the instructions"
+      ],
+      "answer": "The person who teaches the volunteers",
+      "explanation": "The agent suffix -er identifies a person who does the action. The trainer provides instruction."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-11",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "sufijo",
+      "prompt": "How does the handle fit if it fits “securely”?",
+      "stimulus": "The replacement handle fits securely, so it does not move when the cart is pulled.",
+      "type": "choice",
+      "options": [
+        "Firmly in place",
+        "Only in cold weather",
+        "For a short time at first",
+        "Loosely enough to move"
+      ],
+      "answer": "Firmly in place",
+      "explanation": "The suffix -ly forms an adverb here. Securely describes the stable way the handle fits."
+    },
+    {
+      "id": "NM2-ING-REF-MOR-12",
+      "subject": "ING",
+      "code": "I04",
+      "subtopic": "sufijo",
+      "prompt": "What does “helpful” mean here?",
+      "stimulus": "The illustrated guide was helpful when Ana needed to find the right switch.",
+      "type": "choice",
+      "options": [
+        "Useful for the task",
+        "Able to open a switch",
+        "Hard to keep nearby",
+        "Designed to delay the task"
+      ],
+      "answer": "Useful for the task",
+      "explanation": "The suffix -ful forms an adjective here. The guide provided help with identifying the switch."
+    },
+    {
+      "id": "NM2-LEN-REF-REC-01",
+      "subject": "LEN",
+      "code": "L01",
+      "prompt": "Han pasado 30 minutos, pero el zapallo sigue duro en el centro. Según la receta, ¿qué conviene hacer?",
+      "stimulus": "Sopa de zapallo asado · 4 porciones\n\nIngredientes: 600 g de zapallo, 1 cebolla, 2 cucharadas de aceite y 500 ml de caldo de verduras.\n\n1. Corta el zapallo en cubos del mismo tamaño. Mézclalo con la cebolla y el aceite.\n2. Hornea a 200 °C durante 25 a 30 minutos, hasta que puedas atravesar el zapallo con un tenedor.\n3. Licúa las verduras con la mitad del caldo. Agrega el resto de a poco, hasta obtener la consistencia que prefieras.",
+      "type": "choice",
+      "options": [
+        "Mantener el zapallo en el horno hasta que se pueda atravesar con un tenedor.",
+        "Apagar el horno y aprovechar el calor residual para entibiar el caldo.",
+        "Retirar el zapallo y dejarlo reposar antes de incorporarle todo el caldo.",
+        "Licuar el zapallo con la mitad del caldo y volver a calentar la sopa."
+      ],
+      "answer": "Mantener el zapallo en el horno hasta que se pueda atravesar con un tenedor.",
+      "explanation": "El tiempo es orientativo. La receta indica comprobar la cocción con un tenedor antes de licuar las verduras."
+    },
+    {
+      "id": "NM2-LEN-REF-REC-02",
+      "subject": "LEN",
+      "code": "L03",
+      "prompt": "Si prefieres una sopa más espesa, ¿qué decisión se ajusta a la indicación del último paso?",
+      "stimulus": "Sopa de zapallo asado · 4 porciones\n\nIngredientes: 600 g de zapallo, 1 cebolla, 2 cucharadas de aceite y 500 ml de caldo de verduras.\n\n1. Corta el zapallo en cubos del mismo tamaño. Mézclalo con la cebolla y el aceite.\n2. Hornea a 200 °C durante 25 a 30 minutos, hasta que puedas atravesar el zapallo con un tenedor.\n3. Licúa las verduras con la mitad del caldo. Agrega el resto de a poco, hasta obtener la consistencia que prefieras.",
+      "type": "choice",
+      "options": [
+        "Detenerse al alcanzar la textura deseada, aunque sobre caldo.",
+        "Incorporar los 500 ml de caldo antes de encender la licuadora.",
+        "Reducir la cantidad de zapallo antes de mezclarlo con la cebolla y el aceite.",
+        "Añadir todo el caldo de una vez y licuar por un tiempo más breve."
+      ],
+      "answer": "Detenerse al alcanzar la textura deseada, aunque sobre caldo.",
+      "explanation": "El último paso indica ajustar la consistencia agregando el caldo poco a poco. Dejar una parte sin agregar permite que la sopa quede más espesa."
+    },
+    {
+      "id": "NM2-LEN-REF-REC-03",
+      "subject": "LEN",
+      "code": "L04",
+      "prompt": "¿Qué función cumple la lista que aparece antes de los pasos numerados?",
+      "stimulus": "Sopa de zapallo asado · 4 porciones\n\nIngredientes: 600 g de zapallo, 1 cebolla, 2 cucharadas de aceite y 500 ml de caldo de verduras.\n\n1. Corta el zapallo en cubos del mismo tamaño. Mézclalo con la cebolla y el aceite.\n2. Hornea a 200 °C durante 25 a 30 minutos, hasta que puedas atravesar el zapallo con un tenedor.\n3. Licúa las verduras con la mitad del caldo. Agrega el resto de a poco, hasta obtener la consistencia que prefieras.",
+      "type": "choice",
+      "options": [
+        "Indicar los ingredientes y sus cantidades.",
+        "Enumerar los utensilios necesarios para cocer y licuar las verduras.",
+        "Indicar el orden de cocción.",
+        "Dar instrucciones para comprobar el punto de cocción."
+      ],
+      "answer": "Indicar los ingredientes y sus cantidades.",
+      "explanation": "La lista ayuda a preparar los ingredientes. Los pasos numerados indican cuándo y cómo se utilizan."
+    },
+    {
+      "id": "NM2-LEN-REF-REC-04",
+      "subject": "LEN",
+      "code": "L01",
+      "prompt": "¿Qué indica hacer la receta mientras la cebolla está en el jugo de limón?",
+      "stimulus": "Ensalada de lentejas con limón · 2 porciones\n\nIngredientes: 2 tazas de lentejas cocidas, 1 tomate, ½ cebolla, el jugo de 1 limón y 2 cucharadas de aceite.\n\n1. Pica la cebolla y déjala cinco minutos en el jugo de limón. Mientras tanto, corta el tomate.\n2. Agrega las lentejas y el tomate al recipiente donde está la cebolla. Mezcla con el aceite.\n3. Refrigera 15 minutos antes de servir. Si quieres agregar perejil, hazlo justo antes de servir.",
+      "type": "choice",
+      "options": [
+        "Cortar el tomate.",
+        "Picar perejil.",
+        "Añadir aceite.",
+        "Refrigerar la mezcla."
+      ],
+      "answer": "Cortar el tomate.",
+      "explanation": "El primer paso propone cortar el tomate durante los cinco minutos en que la cebolla permanece en el jugo de limón."
+    },
+    {
+      "id": "NM2-LEN-REF-REC-05",
+      "subject": "LEN",
+      "code": "L03",
+      "prompt": "Si no tienes perejil, ¿qué puedes hacer sin cambiar las instrucciones principales?",
+      "stimulus": "Ensalada de lentejas con limón · 2 porciones\n\nIngredientes: 2 tazas de lentejas cocidas, 1 tomate, ½ cebolla, el jugo de 1 limón y 2 cucharadas de aceite.\n\n1. Pica la cebolla y déjala cinco minutos en el jugo de limón. Mientras tanto, corta el tomate.\n2. Agrega las lentejas y el tomate al recipiente donde está la cebolla. Mezcla con el aceite.\n3. Refrigera 15 minutos antes de servir. Si quieres agregar perejil, hazlo justo antes de servir.",
+      "type": "choice",
+      "options": [
+        "Servir la ensalada después de refrigerarla, omitiendo el perejil.",
+        "Servirla de inmediato, sin refrigerar.",
+        "Sustituir el perejil por más jugo de limón.",
+        "Esperar cinco minutos más antes de mezclar el tomate con las lentejas."
+      ],
+      "answer": "Servir la ensalada después de refrigerarla, omitiendo el perejil.",
+      "explanation": "La frase «Si quieres agregar perejil» presenta ese ingrediente como opcional. La indicación de refrigerar la mezcla sigue siendo válida."
+    },
+    {
+      "id": "NM2-LEN-REF-REC-06",
+      "subject": "LEN",
+      "code": "L06",
+      "prompt": "¿Qué relación entre acciones indica «Mientras tanto» en el primer paso?",
+      "stimulus": "Ensalada de lentejas con limón · 2 porciones\n\nIngredientes: 2 tazas de lentejas cocidas, 1 tomate, ½ cebolla, el jugo de 1 limón y 2 cucharadas de aceite.\n\n1. Pica la cebolla y déjala cinco minutos en el jugo de limón. Mientras tanto, corta el tomate.\n2. Agrega las lentejas y el tomate al recipiente donde está la cebolla. Mezcla con el aceite.\n3. Refrigera 15 minutos antes de servir. Si quieres agregar perejil, hazlo justo antes de servir.",
+      "type": "choice",
+      "options": [
+        "Que se puede cortar el tomate durante el tiempo de reposo de la cebolla.",
+        "Que se corta el tomate después de dejar reposar la cebolla.",
+        "Que cortar el tomate es una alternativa a dejar reposar la cebolla en el jugo.",
+        "Que se debe cortar el tomate antes de picar la cebolla."
+      ],
+      "answer": "Que se puede cortar el tomate durante el tiempo de reposo de la cebolla.",
+      "explanation": "«Mientras tanto» indica que el tomate puede cortarse durante esos mismos cinco minutos. Las acciones se pueden realizar en paralelo."
+    },
+    {
+      "id": "NM2-CIE-REF-ADN-01",
+      "subject": "CIE",
+      "code": "C06",
+      "prompt": "¿Cómo se denomina esta estructura?",
+      "stimulus": "En un modelo de ADN, dos hebras se enrollan una alrededor de la otra. Las bases de una hebra quedan frente a las de la otra.",
+      "type": "choice",
+      "options": [
+        "Doble hélice.",
+        "Hebra simple.",
+        "Triple hélice.",
+        "Doble anillo."
+      ],
+      "answer": "Doble hélice.",
+      "explanation": "Las dos hebras enrolladas forman una doble hélice. Las bases se aparean hacia el interior de la estructura."
+    },
+    {
+      "id": "NM2-CIE-REF-ADN-02",
+      "subject": "CIE",
+      "code": "C06",
+      "prompt": "¿Qué conjunto de fichas debe usar para representar un nucleótido del ADN?",
+      "stimulus": "Un grupo está construyendo un modelo de un fragmento de ADN. Usa fichas para representar las piezas de cada nucleótido.",
+      "type": "choice",
+      "options": [
+        "Una base nitrogenada, desoxirribosa y un fosfato.",
+        "Una base nitrogenada, ribosa y un fosfato.",
+        "Una base nitrogenada, desoxirribosa y un aminoácido.",
+        "Dos bases nitrogenadas, desoxirribosa y un fosfato."
+      ],
+      "answer": "Una base nitrogenada, desoxirribosa y un fosfato.",
+      "explanation": "Cada nucleótido del ADN tiene una base nitrogenada, un azúcar llamado desoxirribosa y un grupo fosfato. La ribosa corresponde a los nucleótidos del ARN."
+    },
+    {
+      "id": "NM2-CIE-REF-ADN-03",
+      "subject": "CIE",
+      "code": "C06",
+      "prompt": "¿Qué base debería aparecer enfrente en la hebra complementaria?",
+      "stimulus": "En un esquema de dos hebras de ADN, una base de la primera hebra está identificada con la letra C.",
+      "type": "choice",
+      "options": [
+        "Guanina (G).",
+        "Adenina (A).",
+        "Timina (T).",
+        "Citosina (C)."
+      ],
+      "answer": "Guanina (G).",
+      "explanation": "En el ADN, la citosina se aparea con la guanina. El otro par de bases es adenina con timina."
+    },
+    {
+      "id": "NM2-CIE-REF-ADN-04",
+      "subject": "CIE",
+      "code": "C06",
+      "prompt": "¿Qué cambio arregla el error si se mantiene la A?",
+      "stimulus": "En un dibujo, un par de bases de ADN se ha representado como A–G.",
+      "type": "choice",
+      "options": [
+        "Cambiar G por T.",
+        "Cambiar G por C.",
+        "Cambiar G por A.",
+        "Cambiar G por U."
+      ],
+      "answer": "Cambiar G por T.",
+      "explanation": "La adenina se aparea con la timina en el ADN. El uracilo se encuentra normalmente en el ARN."
+    },
+    {
+      "id": "NM2-CIE-REF-ADN-05",
+      "subject": "CIE",
+      "code": "C06",
+      "prompt": "¿Qué representan los lados de la escalera?",
+      "stimulus": "Al comparar el ADN con una escalera de cuerda, los lados siguen el recorrido de cada hebra y los peldaños conectan ambas hebras.",
+      "type": "choice",
+      "options": [
+        "La sucesión de azúcares y fosfatos de cada hebra.",
+        "Los pares de bases nitrogenadas de ambas hebras.",
+        "Las bases nitrogenadas libres de cada hebra.",
+        "La sucesión de aminoácidos unidos a cada hebra."
+      ],
+      "answer": "La sucesión de azúcares y fosfatos de cada hebra.",
+      "explanation": "El esqueleto de cada hebra está formado por azúcares y fosfatos alternados. Los pares de bases ubicados entre las hebras representan los peldaños."
+    },
+    {
+      "id": "NM2-CIE-REF-ADN-06",
+      "subject": "CIE",
+      "code": "C06",
+      "prompt": "¿Qué característica permite distinguir estos fragmentos?",
+      "stimulus": "Dos fragmentos de ADN tienen la misma cantidad de nucleótidos. Al registrar una hebra de cada fragmento, se obtienen A–T–G–C y A–G–T–C.",
+      "type": "choice",
+      "options": [
+        "El orden de las bases.",
+        "La longitud total de las hebras.",
+        "Los tipos de azúcar de cada fragmento.",
+        "La cantidad de bases de cada tipo."
+      ],
+      "answer": "El orden de las bases.",
+      "explanation": "Ambos fragmentos tienen igual longitud y una base de cada tipo en la hebra mostrada. Se diferencian en la secuencia de esas bases."
+    }
+  ]
+}

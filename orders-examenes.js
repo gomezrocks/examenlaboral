@@ -1,5 +1,6 @@
 import { createHmac, randomUUID, timingSafeEqual } from 'node:crypto';
-import { getProduct, isProductAvailableForSale } from './productos-examenes.js';
+import { getProduct, isProductAvailableForSale, examMembershipRef } from './productos-examenes.js';
+import { NM2_ADULTS_PRODUCT } from './nm2-adultos-config.js';
 
 const MP_API = 'https://api.mercadopago.com/v1/orders';
 const readToken = () => {
@@ -47,8 +48,8 @@ export function registerExamenesLibresOrders(app, admin) {
       }
       // Evitar que el estudiante pague dos veces por un curso ya desbloqueado.
       // Esta comprobación no altera la lógica histórica de 1° Básico.
-      if (['examenesLibres2Basico', 'examenesLibres3Basico', 'examenesLibres4Basico', 'examenesLibres5Basico', 'examenesLibres6Basico', 'examenesLibres7Basico', 'examenesLibres8Basico', 'examenesLibres1Medio', 'examenesLibres2Medio', 'examenesLibres3Medio', 'examenesLibres4Medio'].includes(product.id)) {
-        const memberSnap = await db.collection('users').doc(user.uid).get();
+      if (['examenesLibres2Basico', 'examenesLibres3Basico', 'examenesLibres4Basico', 'examenesLibres5Basico', 'examenesLibres6Basico', 'examenesLibres7Basico', 'examenesLibres8Basico', 'examenesLibres1Medio', 'examenesLibres2Medio', 'examenesLibres3Medio', 'examenesLibres4Medio', NM2_ADULTS_PRODUCT].includes(product.id)) {
+        const memberSnap = await examMembershipRef(db,product.id,user.uid).get();
         const member = memberSnap.data()?.products?.[product.id];
         const until = member?.premiumUntil;
         const untilMs = until?.toMillis?.() || (until ? new Date(until).getTime() : 0);
@@ -134,7 +135,7 @@ export function registerExamenesLibresOrders(app, admin) {
       await db.runTransaction(async tx => {
         const current = await tx.get(ref);
         if (current.data()?.status === 'accredited') return;
-        const userRef = db.collection('users').doc(record.uid);
+        const userRef = examMembershipRef(db,product.id,record.uid);
         tx.set(userRef, { products: { [product.id]: {
           premium: true, premiumUntil: null,
           premiumSince: admin.firestore.FieldValue.serverTimestamp()

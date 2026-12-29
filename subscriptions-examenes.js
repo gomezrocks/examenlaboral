@@ -1,9 +1,11 @@
 import { randomUUID } from 'node:crypto';
-import { getProduct, isProductAvailableForSale } from './productos-examenes.js';
+import { getProduct, isProductAvailableForSale, examMembershipRef } from './productos-examenes.js';
+import { NM2_ADULTS_PRODUCT } from './nm2-adultos-config.js';
 import { validWebhookSignature } from './orders-examenes.js';
 
 const API = 'https://api.mercadopago.com';
 const MONTHLY_AMOUNT = 4990;
+export { MONTHLY_AMOUNT };
 // Acreditación siempre aislada por curso, también al reconciliar webhooks.
 const isKnownCourse = id => [
   'examenesLibres1Basico',
@@ -17,7 +19,8 @@ const isKnownCourse = id => [
   'examenesLibres1Medio',
   'examenesLibres2Medio',
   'examenesLibres3Medio',
-  'examenesLibres4Medio'
+  'examenesLibres4Medio',
+  NM2_ADULTS_PRODUCT
 ].includes(id);
 async function mp(path, options = {}) {
   if (!process.env.MP_EXAMENES_ACCESS_TOKEN) throw new Error('Falta token de Mercado Pago');
@@ -65,7 +68,7 @@ export function registerExamenesLibresSubscriptions(app, admin) {
     await db.runTransaction(async tx => {
       const prior = await tx.get(paidRef);
       if (prior.exists) return;
-      const userRef = db.collection('users').doc(record.uid);
+      const userRef = examMembershipRef(db,record.product,record.uid);
       const user = await tx.get(userRef);
       const product = user.data()?.products?.[record.product];
       // Un acceso de pago único no puede convertirse en acceso temporal.
@@ -128,7 +131,7 @@ export function registerExamenesLibresSubscriptions(app, admin) {
       for (const invoice of (invoices.results || [])) {
         if (await creditAuthorizedPayment(invoice, user.uid)) credited = true;
       }
-      const userDoc = await db.collection('users').doc(user.uid).get();
+      const userDoc = await examMembershipRef(db,saved.data().product,user.uid).get();
       const active = userDoc.data()?.products?.[saved.data().product];
       const until = active?.premiumUntil?.toMillis?.() ?? 0;
       const premium = active?.premium === true && (active?.premiumUntil === null || until > Date.now());
@@ -212,7 +215,7 @@ export function registerExamenesLibresSubscriptions(app, admin) {
         return res.json({ product: product.id, init_point: existing.checkout.init_point, reused: true });
       }
 
-      const userDoc = await db.collection('users').doc(user.uid).get();
+      const userDoc = await examMembershipRef(db,product.id,user.uid).get();
       const membership = userDoc.data()?.products?.[product.id];
       const until = membership?.premiumUntil;
       const untilMs = until?.toMillis?.() || (until ? new Date(until).getTime() : 0);

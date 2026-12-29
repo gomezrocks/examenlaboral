@@ -1,6 +1,9 @@
+import { NM2_ADULTS_PRODUCT, canSellNm2Adults } from './nm2-adultos-config.js';
+
 // Exámenes Libres: ID de producto separado por curso.
 // La disponibilidad para VENDER no es lo mismo que la capacidad de acreditar
 // compras previamente iniciadas. No desactivar webhooks cuando se apaga venta.
+
 const PRODUCTS = Object.freeze({
   examenesLibres1Basico: Object.freeze({
     id: 'examenesLibres1Basico',
@@ -73,6 +76,12 @@ const PRODUCTS = Object.freeze({
     reason: 'Exámenes Libres 4° Medio Premium - ApruebaTodo',
     amount: 12990, currency: 'CLP',
     backUrl: 'https://4medio.apruebatodo.cl/'
+  }),
+  [NM2_ADULTS_PRODUCT]: Object.freeze({
+    id: NM2_ADULTS_PRODUCT,
+    reason: 'Exámenes Libres 3° y 4° Medio Adultos Premium - ApruebaTodo',
+    amount: 12990, currency: 'CLP',
+    backUrl: 'https://3y4medioadultos.apruebatodo.cl/?premium=retorno'
   })
 });
 
@@ -81,8 +90,14 @@ export function getProduct(id) {
   return Object.prototype.hasOwnProperty.call(PRODUCTS, id) ? PRODUCTS[id] : null;
 }
 
+export function examMembershipRef(db, productId, uid) {
+  const collection=productId===NM2_ADULTS_PRODUCT?'examenes_libres_nm2_entitlements':'users';
+  return db.collection(collection).doc(uid);
+}
+
 // Protege NUEVOS checkouts; esta verificación ocurre en Render, no en el navegador.
 export async function isProductAvailableForSale(productId, db) {
+  if (productId === NM2_ADULTS_PRODUCT) return canSellNm2Adults();
   if (productId === 'examenesLibres4Medio') return process.env.EXAMENES_4M_PAGOS_HABILITADOS === 'true';
   if (productId === 'examenesLibres3Medio') return process.env.EXAMENES_3M_PAGOS_HABILITADOS === 'true';
   if (productId === 'examenesLibres2Medio') return process.env.EXAMENES_2M_PAGOS_HABILITADOS === 'true';
