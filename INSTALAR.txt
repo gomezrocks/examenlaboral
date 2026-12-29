@@ -1,0 +1,47 @@
+ApruebaTodo · 3° y 4° Medio Adultos · Render v1.1.0
+
+1. En la raíz del repositorio que despliega examenlaboral, comprueba
+   si server.js ya llama a registerNm2AdultPremium.
+
+   Si falta la integración, usa el parche completo de este ZIP:
+
+     git apply --check "/ruta/actualizar-render.patch"
+     git apply "/ruta/actualizar-render.patch"
+
+   Ejecuta la segunda orden si la comprobación pasa. El parche incluye
+   la integración de Adultos y sus bancos. Si falla la comprobación,
+   compara la versión del repositorio con su base antes de publicar.
+
+   Si server.js ya registra Adultos NM2, actualiza junto a server.js
+   solo premium-nm2-adultos.js, banco-nm2-premium-v1.0.8.json y
+   banco-nm2-premium-v1.1.0.json. Conserva banco-nm2-premium.json
+   para los clientes que todavía consultan sin versión.
+
+2. Despliega el código en Render. Antes de activar las ventas, confirma
+   que esta URL devuelve JSON del producto examenesLibresNM2Adultos
+   con catalog: "1.1.0":
+
+   https://examenlaboral.onrender.com/examenes-libres-nm2/oferta?catalog=1.1.0
+
+   Si devuelve "Cannot GET", el build activo todavía no registra Adultos.
+   Con la variable apagada la oferta indica available: false.
+   La ruta de contenido devuelve 401 sin sesión. Con Premium activo
+   entrega 1115 preguntas de la versión 1.1.0.
+
+3. En Render, abre examenlaboral → Environment → Add variable.
+   Si la variable ya existe, edita su valor en lugar de duplicarla.
+
+     EXAMENES_NM2_ADULTOS_PAGOS_HABILITADOS=true
+
+   Usa true en minúsculas y sin comillas para nuevas ventas.
+   Usa false para pausarlas. El acceso ya acreditado se verifica
+   por separado. Esta variable se configura en Render, en el servicio.
+
+   El backend comparte MP_EXAMENES_ACCESS_TOKEN y
+   MP_EXAMENES_WEBHOOK_SECRET con los demás Exámenes Libres.
+   Si el parche ya está desplegado y solo cambias la variable, usa
+   Save and deploy para relanzar el build existente con el valor nuevo.
+
+4. Publica la versión web 1.1.1 en la raíz del subdominio de Adultos
+   si aún no la publicaste. Comprueba la primera prueba gratis y una
+   prueba Premium con una cuenta que ya tenga acceso.
