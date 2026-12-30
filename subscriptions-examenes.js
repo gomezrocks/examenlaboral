@@ -3,6 +3,7 @@ import { getProduct, isProductAvailableForSale, examMembershipRef } from './prod
 import { NM2_ADULTS_PRODUCT } from './nm2-adultos-config.js';
 import { NB3_ADULTS_PRODUCT } from './nb3-adultos-config.js';
 import { NM1_ADULTS_PRODUCT } from './nm1-adultos-config.js';
+import { NB2_ADULTS_PRODUCT } from './nb2-adultos-config.js';
 import { validWebhookSignature } from './orders-examenes.js';
 
 const API = 'https://api.mercadopago.com';
@@ -24,7 +25,8 @@ const isKnownCourse = id => [
   'examenesLibres4Medio',
   NM2_ADULTS_PRODUCT,
   NB3_ADULTS_PRODUCT,
-  NM1_ADULTS_PRODUCT
+  NM1_ADULTS_PRODUCT,
+  NB2_ADULTS_PRODUCT
 ].includes(id);
 async function mp(path, options = {}) {
   if (!process.env.MP_EXAMENES_ACCESS_TOKEN) throw new Error('Falta token de Mercado Pago');

@@ -7,6 +7,7 @@ import { registerExamenesLibresSubscriptions } from "./subscriptions-examenes.js
 import { registerNm2AdultPremium } from "./premium-nm2-adultos.js";
 import { registerNb3AdultPremium } from "./premium-nb3-adultos.js";
 import { registerNm1AdultPremium } from "./premium-nm1-adultos.js";
+import { registerNb2AdultPremium } from "./premium-nb2-adultos.js";
 import { registerApruebaTodoAdmin } from "./admin-apruebatodo.js";
 
 import { validWebhookSignature, registerExamenesLibresOrders as registerFinesBasicaOrders } from './orders-fines-basica.js';
@@ -47,6 +48,7 @@ const examSubscriptionsWebhook = registerExamenesLibresSubscriptions(app, examAd
 registerNm2AdultPremium(app, examAdmin);
 registerNb3AdultPremium(app, examAdmin);
 registerNm1AdultPremium(app, examAdmin);
+registerNb2AdultPremium(app, examAdmin);
 // Un único destino HTTPS de webhooks en Mercado Pago para ambas modalidades.
 app.post("/webhook-examenes-libres", async (req, res) => {
   // Diagnóstico no sensible: jamás registrar firmas o el payload completo.
