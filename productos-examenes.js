@@ -1,6 +1,7 @@
 import { NM2_ADULTS_PRODUCT, canSellNm2Adults } from './nm2-adultos-config.js';
 
 import { NB3_ADULTS_PRODUCT, canSellNb3Adults } from './nb3-adultos-config.js';
+import { NM1_ADULTS_PRODUCT, canSellNm1Adults } from './nm1-adultos-config.js';
 
 // Exámenes Libres: ID de producto separado por curso.
 // La disponibilidad para VENDER no es lo mismo que la capacidad de acreditar
@@ -85,6 +86,12 @@ const PRODUCTS = Object.freeze({
     amount: 12990, currency: 'CLP',
     backUrl: 'https://7y8basicoadultos.apruebatodo.cl/?premium=retorno'
   }),
+  [NM1_ADULTS_PRODUCT]: Object.freeze({
+    id: NM1_ADULTS_PRODUCT,
+    reason: 'Exámenes Libres 1° y 2° Medio Adultos Premium - ApruebaTodo',
+    amount: 12990, currency: 'CLP',
+    backUrl: 'https://1y2medioadultos.apruebatodo.cl/?premium=retorno'
+  }),
   [NM2_ADULTS_PRODUCT]: Object.freeze({
     id: NM2_ADULTS_PRODUCT,
     reason: 'Exámenes Libres 3° y 4° Medio Adultos Premium - ApruebaTodo',
@@ -99,7 +106,8 @@ export function getProduct(id) {
 }
 
 export function examMembershipRef(db, productId, uid) {
-  const collection=productId===NB3_ADULTS_PRODUCT?'examenes_libres_nb3_entitlements':
+  const collection=productId===NM1_ADULTS_PRODUCT?'examenes_libres_nm1_entitlements':
+    productId===NB3_ADULTS_PRODUCT?'examenes_libres_nb3_entitlements':
     productId===NM2_ADULTS_PRODUCT?'examenes_libres_nm2_entitlements':'users';
   return db.collection(collection).doc(uid);
 }
@@ -107,6 +115,7 @@ export function examMembershipRef(db, productId, uid) {
 // Protege NUEVOS checkouts; esta verificación ocurre en Render, no en el navegador.
 export async function isProductAvailableForSale(productId, db) {
   if (productId === NB3_ADULTS_PRODUCT) return canSellNb3Adults();
+  if (productId === NM1_ADULTS_PRODUCT) return canSellNm1Adults();
   if (productId === NM2_ADULTS_PRODUCT) return canSellNm2Adults();
   if (productId === 'examenesLibres4Medio') return process.env.EXAMENES_4M_PAGOS_HABILITADOS === 'true';
   if (productId === 'examenesLibres3Medio') return process.env.EXAMENES_3M_PAGOS_HABILITADOS === 'true';
